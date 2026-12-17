@@ -1,0 +1,8 @@
+2025-01-22 10:43:38,119 : INFO : root : Loading config.
+2025-01-22 10:43:38,123 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-01-22 10:43:38,123 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-01-22 10:43:38,243 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-01-22 10:43:38,243 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1d9faf2d7b9f11631f1b31b591009b84.mpf_cache
+2025-01-22 10:43:38,244 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-01-22 10:43:38,245 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\modes\base\config\base.yaml
+2025-01-22 10:43:38,245 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\base\config\base.yaml.

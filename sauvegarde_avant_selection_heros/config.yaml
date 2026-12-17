@@ -1,0 +1,93 @@
+#config_version=6
+
+## MPF Main Machine Config File
+#
+# This file defines your system-wide properties like switches,
+# drivers, ball devices, hardware platforms, and more. You can
+# include everything here, or create sub-config files to be
+# imported and merged with this one.
+
+#hardware:
+#  platform: opp # carte cobrapin
+
+config:
+  - config_ball_devices.yaml
+  - config_switches.yaml
+  - config_coils.yaml
+  - config_lights.yaml
+
+modes:
+  - attract
+  - base
+#  - hero_select
+#  - center_post
+#  - ball_save
+#  - skill_shot
+#  - vega_saucers # mission bumpers comme les jets sur AFM et RFM
+#  - multiballes_rampes
+
+playfields:
+  playfield:
+    default_source_device: bd_plunger
+    tags: default
+
+flippers:
+  left_flipper:
+    main_coil: c_flipper_left_main
+    hold_coil: c_flipper_left_hold
+    activation_switch: s_flipper_left
+  right_flipper:
+    main_coil: c_flipper_right_main
+    hold_coil: c_flipper_right_hold
+    activation_switch: s_flipper_right
+
+displays:
+  width: 1605
+  height: 490
+
+machine:
+  balls_installed: 4
+
+game:
+  balls_per_game: 3
+  max_players: 4
+  add_player_switch_tag: add_player
+
+switches:
+  start_button:
+    number: s_start_button
+    tags: add_player  # Associe le bouton Start à l'ajout de joueurs
+
+ball_devices:
+  bd_trough: # magasin de billes
+    ball_switches: s_trough1, s_trough2, s_trough3, s_trough4
+    eject_coil: c_trough_eject
+    tags: trough, home, drain
+    jam_switch: s_trough4
+    eject_coil_jam_pulse: 15ms
+    debug: true
+    eject_timeouts: 2s
+  bd_plunger: # lanceur
+    ball_switches: s_plunger
+    eject_coil: c_plunger_eject
+    mechanical_eject: true
+    eject_timeouts: 5s
+  bd_catapult:
+    ball_switches: s_catapult
+    eject_coil: c_catapult
+
+spinners:
+  catapult_spinner:
+    switch: s_catapult_spinner # spinner sortie couloir de gauche
+    idle_ms: 1000
+    max_events_per_second: 2
+
+virtual_platform_start_active_switches:
+  - s_trough1
+  - s_trough2
+  - s_trough3
+  - s_trough4
+
+event_player:
+  s_start_button_active: game_start
+  game_start: start_hero_select_mode

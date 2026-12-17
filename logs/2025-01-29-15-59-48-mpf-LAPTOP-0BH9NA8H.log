@@ -1,0 +1,6 @@
+2025-01-29 15:59:48,327 : INFO : root : Loading config.
+2025-01-29 15:59:48,327 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-01-29 15:59:48,327 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-01-29 15:59:48,327 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2025-01-29 15:59:48,353 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2025-01-29 15:59:48,353 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\config\config.yaml.

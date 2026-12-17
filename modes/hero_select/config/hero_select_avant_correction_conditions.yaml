@@ -1,0 +1,43 @@
+#config_version=6
+
+mode:
+  start_events: show_hero_select_mode
+  stop_events: carousel_item_selected{carousel=hero_select}
+  code: mpf.modes.carousel.code.carousel.Carousel
+  priority: 120
+  game_mode: false
+  use_wait_queue: true
+
+mode_settings:
+  selectable_items:
+    - actarus
+    - venusia
+    - alcor
+    - phenicia
+  next_item_events: s_flipper_right_active
+  previous_item_events: s_flipper_left_active
+  select_item_events: s_fire_button_active
+
+slide_player:
+  mode_hero_select_started: hero_select
+
+variable_player:
+  carousel_item_selected{carousel=hero_select, item=actarus}:
+    hero:
+      string: actarus
+      action: set
+  carousel_item_selected{carousel=hero_select, item=venusia}:
+    hero:
+      string: venusia
+      action: set
+  carousel_item_selected{carousel=hero_select, item=alcor}:
+    hero:
+      string: alcor
+      action: set
+  carousel_item_selected{carousel=hero_select, item=phenicia}:
+    hero:
+      string: phenicia
+      action: set
+
+event_player:
+  carousel_item_selected{carousel=hero_select}: hero_selection_done

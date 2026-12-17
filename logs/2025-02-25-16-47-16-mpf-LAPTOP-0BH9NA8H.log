@@ -1,0 +1,97 @@
+2025-02-25 16:47:16,812 : INFO : root : Loading config.
+2025-02-25 16:47:16,817 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-02-25 16:47:16,818 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-02-25 16:47:16,818 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2025-02-25 16:47:16,833 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2025-02-25 16:47:16,833 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\config\config.yaml.
+2025-02-25 16:47:16,852 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-02-25 16:47:16,853 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_ball_devices.yaml
+2025-02-25 16:47:16,857 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2025-02-25 16:47:16,860 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_coils.yaml
+2025-02-25 16:47:16,864 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_lights.yaml
+2025-02-25 16:47:16,867 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-02-25 16:47:16,983 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-25 16:47:16,985 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1d9faf2d7b9f11631f1b31b591009b84.mpf_cache
+2025-02-25 16:47:16,985 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-25 16:47:16,986 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1017fa373065ec9f1c1c77ab770d8559.mpf_cache
+2025-02-25 16:47:16,987 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\7dd4b4dae84c8653f89eb423d93f8be4.mpf_cache
+2025-02-25 16:47:16,988 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev6
+2025-02-25 16:47:16,988 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-02-25-16-47-16-mpf-LAPTOP-0BH9NA8H.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-02-25-16-47-16-mpf-LAPTOP-0BH9NA8H.log'}
+2025-02-25 16:47:16,988 : INFO : Machine : MPF path: C:\Users\frank\mpf\Lib\site-packages\mpf
+2025-02-25 16:47:16,988 : INFO : Machine : Machine path: C:\Users\frank\Documents\GoldorakGo
+2025-02-25 16:47:16,988 : INFO : Machine : Platform: win32
+2025-02-25 16:47:16,988 : INFO : Machine : Python executable location: C:\Users\frank\mpf\Scripts\python.exe
+2025-02-25 16:47:16,988 : INFO : Machine : Python version: 3.12.8 (64-bit)
+2025-02-25 16:47:16,990 : INFO : Machine : Initializing MPF...
+2025-02-25 16:47:17,140 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,185 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,186 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,186 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,186 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.8', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,379 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,379 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,379 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,379 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,379 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,379 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-02-25-16-47-16-mpf-LAPTOP-0BH9NA8H.log', 'prev_value': None, 'change': True}
+2025-02-25 16:47:17,379 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-02-25 16:47:17,427 : ERROR : asyncio : Exception in callback EventManager._queue_task_done(<Task finishe...ype: 'dict'")>)
+handle: <Handle EventManager._queue_task_done(<Task finishe...ype: 'dict'")>)>
+Traceback (most recent call last):
+  File "C:\Users\frank\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\events.py", line 795, in _queue_task_done
+    future.result()
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\events.py", line 708, in _run_handlers_sequential
+    handler.callback(queue=queue, **merged_kwargs)
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\config_player.py", line 90, in _initialize_system_wide
+    self.validate_config(
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\config_player.py", line 113, in validate_config
+    validated_config[event] = self.validate_config_entry(settings, event)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\config_players\event_player.py", line 75, in validate_config_entry
+    config = super().validate_config_entry(settings, name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\config_players\flat_config_player.py", line 17, in validate_config_entry
+    config = self._parse_config(settings, name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\config_player.py", line 138, in _parse_config
+    config = self.get_list_config(config)   # pylint: disable-msg=assignment-from-no-return
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\config_players\event_player.py", line 114, in get_list_config
+    result[event] = {}
+    ~~~~~~^^^^^^^
+TypeError: unhashable type: 'dict'
+2025-02-25 16:47:17,522 : INFO : Machine : Starting the main run loop with active modes: []
+2025-02-25 16:47:17,522 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2025-02-25 16:47:17,522 : INFO : Machine : Shutting down...
+2025-02-25 16:47:17,522 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-02-25 16:47:18,538 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\machine.py", line 808, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\frank\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\events.py", line 795, in _queue_task_done
+    future.result()
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\events.py", line 708, in _run_handlers_sequential
+    handler.callback(queue=queue, **merged_kwargs)
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\config_player.py", line 90, in _initialize_system_wide
+    self.validate_config(
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\config_player.py", line 113, in validate_config
+    validated_config[event] = self.validate_config_entry(settings, event)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\config_players\event_player.py", line 75, in validate_config_entry
+    config = super().validate_config_entry(settings, name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\config_players\flat_config_player.py", line 17, in validate_config_entry
+    config = self._parse_config(settings, name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\config_player.py", line 138, in _parse_config
+    config = self.get_list_config(config)   # pylint: disable-msg=assignment-from-no-return
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\config_players\event_player.py", line 114, in get_list_config
+    result[event] = {}
+    ~~~~~~^^^^^^^
+TypeError: unhashable type: 'dict'
+2025-02-25 16:47:18,561 : INFO : root : MPF run loop ended.

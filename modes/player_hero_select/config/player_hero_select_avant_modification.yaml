@@ -1,0 +1,12 @@
+#config_version=6
+
+mode:
+  start_events: game_started
+  stop_events: game_ended
+  priority: 100
+  game_mode: false
+
+queue_relay_player:
+  player_turn_starting{player.ball==0}:
+    post: show_hero_select_mode
+    wait_for: hero_selection_done

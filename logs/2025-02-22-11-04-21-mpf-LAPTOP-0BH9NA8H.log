@@ -1,0 +1,20 @@
+2025-02-22 11:04:21,470 : INFO : root : Loading config.
+2025-02-22 11:04:21,475 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-02-22 11:04:21,475 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-02-22 11:04:21,477 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2025-02-22 11:04:21,477 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2025-02-22 11:04:21,507 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2025-02-22 11:04:21,507 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\config\config.yaml.
+2025-02-22 11:04:21,510 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-02-22 11:04:21,511 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_ball_devices.yaml
+2025-02-22 11:04:21,525 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2025-02-22 11:04:21,529 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_coils.yaml
+2025-02-22 11:04:21,532 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_lights.yaml
+2025-02-22 11:04:21,536 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-02-22 11:04:21,645 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-22 11:04:21,645 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1d9faf2d7b9f11631f1b31b591009b84.mpf_cache
+2025-02-22 11:04:21,646 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-22 11:04:21,647 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1017fa373065ec9f1c1c77ab770d8559.mpf_cache
+2025-02-22 11:04:21,647 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\modes\hero_select\config\hero_select.yaml
+2025-02-22 11:04:21,647 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\hero_select\config\hero_select.yaml.
+2025-02-22 11:04:21,658 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\modes\hero_select\config\hero_select.yaml

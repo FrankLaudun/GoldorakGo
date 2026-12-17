@@ -1,0 +1,488 @@
+2025-02-02 15:37:16,846 : INFO : root : Loading config.
+2025-02-02 15:37:16,849 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-02-02 15:37:16,850 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-02-02 15:37:16,850 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2025-02-02 15:37:16,850 : DEBUG : YAML File Interface : Loading file: C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2025-02-02 15:37:16,863 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2025-02-02 15:37:16,863 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\config\config.yaml.
+2025-02-02 15:37:16,863 : DEBUG : YAML File Interface : Loading file: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-02-02 15:37:16,874 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-02-02 15:37:16,876 : DEBUG : YAML File Interface : Loading file: C:\Users\frank\Documents\GoldorakGo\config\config_ball_devices.yaml
+2025-02-02 15:37:16,878 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_ball_devices.yaml
+2025-02-02 15:37:16,878 : DEBUG : YAML File Interface : Loading file: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2025-02-02 15:37:16,882 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2025-02-02 15:37:16,882 : DEBUG : YAML File Interface : Loading file: C:\Users\frank\Documents\GoldorakGo\config\config_coils.yaml
+2025-02-02 15:37:16,884 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_coils.yaml
+2025-02-02 15:37:16,884 : DEBUG : YAML File Interface : Loading file: C:\Users\frank\Documents\GoldorakGo\config\config_lights.yaml
+2025-02-02 15:37:16,888 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_lights.yaml
+2025-02-02 15:37:16,889 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-02-02 15:37:16,999 : DEBUG : YamlMultifileConfigLoader : Loading mode attract from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2025-02-02 15:37:16,999 : DEBUG : YamlMultifileConfigLoader : Loading mode attract from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2025-02-02 15:37:16,999 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-02 15:37:17,000 : DEBUG : YamlMultifileConfigLoader : Loading mode game from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\game\config\game.yaml
+2025-02-02 15:37:17,000 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1d9faf2d7b9f11631f1b31b591009b84.mpf_cache
+2025-02-02 15:37:17,000 : DEBUG : YamlMultifileConfigLoader : Loading mode attract from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2025-02-02 15:37:17,000 : DEBUG : YamlMultifileConfigLoader : Loading mode attract from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2025-02-02 15:37:17,001 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-02 15:37:17,001 : DEBUG : YamlMultifileConfigLoader : Loading mode base from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\base\config\base.yaml
+2025-02-02 15:37:17,001 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1017fa373065ec9f1c1c77ab770d8559.mpf_cache
+2025-02-02 15:37:17,001 : DEBUG : YamlMultifileConfigLoader : Loading mode hero_select from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\hero_select\config\hero_select.yaml
+2025-02-02 15:37:17,002 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\7dd4b4dae84c8653f89eb423d93f8be4.mpf_cache
+2025-02-02 15:37:17,002 : DEBUG : YamlMultifileConfigLoader : Loading mode ball_save from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\ball_save\config\ball_save.yaml
+2025-02-02 15:37:17,002 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\4baacebd1e4eec0906a7f312a6f5c6c6.mpf_cache
+2025-02-02 15:37:17,003 : DEBUG : YamlMultifileConfigLoader : Loading mode skill_shot from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\skill_shot\config\skill_shot.yaml
+2025-02-02 15:37:17,003 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\43a539efe50bae82d9020ed175138d53.mpf_cache
+2025-02-02 15:37:17,003 : DEBUG : YamlMultifileConfigLoader : Loading mode vega_saucers from C:\Users\frank\mpf\Lib\site-packages\mpf\modes\vega_saucers\config\vega_saucers.yaml
+2025-02-02 15:37:17,003 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\a33e85a488e0186d915a27b5df623a5e.mpf_cache
+2025-02-02 15:37:17,004 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev6
+2025-02-02 15:37:17,004 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-02-02-15-37-16-mpf-LAPTOP-0BH9NA8H.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 10, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-02-02-15-37-16-mpf-LAPTOP-0BH9NA8H.log'}
+2025-02-02 15:37:17,004 : INFO : Machine : MPF path: C:\Users\frank\mpf\Lib\site-packages\mpf
+2025-02-02 15:37:17,004 : INFO : Machine : Machine path: C:\Users\frank\Documents\GoldorakGo
+2025-02-02 15:37:17,004 : INFO : Machine : Platform: win32
+2025-02-02 15:37:17,004 : INFO : Machine : Python executable location: C:\Users\frank\mpf\Scripts\python.exe
+2025-02-02 15:37:17,004 : INFO : Machine : Python version: 3.12.8 (64-bit)
+2025-02-02 15:37:17,006 : DEBUG : asyncio : Using proactor: IocpProactor
+2025-02-02 15:37:17,007 : INFO : Machine : Initializing MPF...
+2025-02-02 15:37:17,086 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,086 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,086 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B19380C520>
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193982740>
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B1939828E0>
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Blur: <asciimatics.widgets.layout.Layout object at 0x000002B1939AD420>
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Blur: <mpf.core.text_ui.MpfLayout object at 0x000002B19385D7F0>
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193982CF0>
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193982C20>
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193982DC0>
+2025-02-02 15:37:17,087 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193982B50>
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193982A80>
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B1939829B0>
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Blur: <asciimatics.widgets.layout.Layout object at 0x000002B1939AD480>
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Focus: <asciimatics.widgets.layout.Layout object at 0x000002B1939AD420>
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Focus: <mpf.core.text_ui.MpfLayout object at 0x000002B19385D7F0>
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Focus: <asciimatics.widgets.layout.Layout object at 0x000002B1939AD480>
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.frame : Cloning: Test
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,088 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,089 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,089 : DEBUG : asciimatics.screen : Processing key: d
+2025-02-02 15:37:17,158 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,191 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,191 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,191 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,192 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.8', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,359 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,359 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,359 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,359 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,359 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,359 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-02-02-15-37-16-mpf-LAPTOP-0BH9NA8H.log', 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,359 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-02-02 15:37:17,361 : DEBUG : ModeController : Loaded mode vega_saucers
+2025-02-02 15:37:17,361 : DEBUG : ModeController : Loaded mode skill_shot
+2025-02-02 15:37:17,366 : DEBUG : ModeController : Loaded mode game
+2025-02-02 15:37:17,371 : DEBUG : ModeController : Loaded mode attract
+2025-02-02 15:37:17,372 : DEBUG : ModeController : Loaded mode base
+2025-02-02 15:37:17,372 : DEBUG : ModeController : Loaded mode ball_save
+2025-02-02 15:37:17,372 : DEBUG : ModeController : Loaded mode hero_select
+2025-02-02 15:37:17,386 : DEBUG : ball_device.bd_trough : Configuring device with settings: '{'ball_switches': 's_trough1, s_trough2, s_trough3, s_trough4', 'eject_coil': 'c_trough_eject', 'tags': ['trough', 'home', 'drain'], 'jam_switch': 's_trough4', 'eject_coil_jam_pulse': '15ms', 'debug': True, 'eject_timeouts': [2000], 'eject_targets': [<ball_device.bd_plunger>], 'label': '%', 'console_log': 'full', 'file_log': 'full', 'entrance_events': {}, 'idle_missing_ball_timeout': 5.0, 'confirm_eject_type': 'target', 'captures_from': <playfield.playfield>, 'ball_missing_timeouts': [], 'ball_missing_target': <playfield.playfield>, 'confirm_eject_switch': None, 'confirm_eject_event': None, 'max_eject_attempts': 0, 'request_ball_events': {}, 'eject_events': {}, 'eject_all_events': {}, 'mechanical_eject': False, 'player_controlled_eject_event': None, 'ball_search_order': 200, 'auto_fire_on_unexpected_ball': True, 'target_on_unexpected_ball': None}'
+2025-02-02 15:37:17,389 : DEBUG : state_machine.skill_shot_success : Configuring device with settings: '{'debug': True, 'states': {'start': {'label': 'skill_start_ready', 'show_when_active': {}, 'events_when_started': [], 'events_when_stopped': []}, 'success': {'label': 'skill successful', 'events_when_started': ['skill_success'], 'show_when_active': {}, 'events_when_stopped': []}, 'failed': {'label': 'skill failed', 'events_when_started': ['skill_failed'], 'show_when_active': {}, 'events_when_stopped': []}}, 'transitions': [{'source': ['start'], 'target': 'success', 'events': ['skill_shot_flashing_hit'], 'events_when_transitioning': []}, {'source': [], 'target': 'failed', 'events': ['skill_shot_unlit_hit', 'timer_skill_shot_timeout_complete'], 'events_when_transitioning': []}], 'label': '%', 'tags': [], 'console_log': 'full', 'file_log': 'full', 'persist_state': False, 'starting_state': 'start'}'
+2025-02-02 15:37:17,398 : DEBUG : spinner.catapult_spinner : Configured event buffer for 500.0
+2025-02-02 15:37:17,398 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-02-02 15:37:17,398 : INFO : SwitchController : Found active switch: ('1-0-36', <Platform.SmartVirtual>) <switch.s_trough1>
+2025-02-02 15:37:17,398 : INFO : SwitchController : Found active switch: ('1-0-37', <Platform.SmartVirtual>) <switch.s_trough2>
+2025-02-02 15:37:17,399 : INFO : SwitchController : Found active switch: ('1-0-38', <Platform.SmartVirtual>) <switch.s_trough3>
+2025-02-02 15:37:17,399 : INFO : SwitchController : Found active switch: ('1-0-39', <Platform.SmartVirtual>) <switch.s_trough4>
+2025-02-02 15:37:17,402 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2025-02-02 15:37:17,404 : DEBUG : asciimatics.widgets.layout : Updating: message
+2025-02-02 15:37:17,404 : DEBUG : asciimatics.widgets.layout : Updating: message
+2025-02-02 15:37:17,404 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.textbox.TextBox object at 0x000002B193A4D360>
+2025-02-02 15:37:17,404 : DEBUG : asciimatics.widgets.layout : Blur: <asciimatics.widgets.layout.Layout object at 0x000002B193AFD2A0>
+2025-02-02 15:37:17,404 : DEBUG : asciimatics.widgets.layout : Blur: <asciimatics.widgets.layout.Layout object at 0x000002B193AFD300>
+2025-02-02 15:37:17,404 : DEBUG : asciimatics.widgets.layout : Focus: <asciimatics.widgets.layout.Layout object at 0x000002B193AFD2A0>
+2025-02-02 15:37:17,404 : DEBUG : asciimatics.widgets.layout : Focus: <asciimatics.widgets.layout.Layout object at 0x000002B193AFD300>
+2025-02-02 15:37:17,404 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2025-02-02 15:37:17,419 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2025-02-02 15:37:17,419 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7AC20>
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7A810>
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7ACF0>
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Blur: <asciimatics.widgets.layout.Layout object at 0x000002B193AFDDE0>
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Blur: <mpf.core.text_ui.MpfLayout object at 0x000002B193A7B690>
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,420 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7B370>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7B2A0>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7B440>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7B1D0>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7B100>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.widget : Widget blur: <asciimatics.widgets.label.Label object at 0x000002B193B7B030>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Blur: <asciimatics.widgets.layout.Layout object at 0x000002B193AFDEA0>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Focus: <asciimatics.widgets.layout.Layout object at 0x000002B193AFDDE0>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Focus: <mpf.core.text_ui.MpfLayout object at 0x000002B193A7B690>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Focus: <asciimatics.widgets.layout.Layout object at 0x000002B193AFDEA0>
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.frame : Cloning: Test
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,421 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,422 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,422 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,422 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,422 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,422 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,422 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,422 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,422 : DEBUG : asciimatics.widgets.layout : Updating: None
+2025-02-02 15:37:17,472 : DEBUG : ball_device.bd_trough : SC: Counted 4 balls. Active switches: [<switch.s_trough1>, <switch.s_trough3>, <switch.s_trough2>, <switch.s_trough4>]. Old: None
+2025-02-02 15:37:17,472 : DEBUG : ball_device.bd_trough : SC: New count 4 last: None
+2025-02-02 15:37:17,472 : INFO : ball_device.bd_trough : BCH: Initial count: 4
+2025-02-02 15:37:17,473 : INFO : ball_device.bd_trough : State: idle
+2025-02-02 15:37:17,473 : DEBUG : ball_device.bd_trough : Waiting for eject request.
+2025-02-02 15:37:17,473 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2025-02-02 15:37:17,473 : INFO : ball_device.bd_plunger : State: idle
+2025-02-02 15:37:17,474 : INFO : ball_device.bd_catapult : BCH: Initial count: 0
+2025-02-02 15:37:17,474 : INFO : ball_device.bd_catapult : State: idle
+2025-02-02 15:37:17,479 : DEBUG : Machine : "info_lights:" section not found in machine configuration, so the InfoLights will not be used.
+2025-02-02 15:37:17,481 : DEBUG : Machine : "switch_player:" section not found in machine configuration, so the SwitchPlayer will not be used.
+2025-02-02 15:37:17,487 : DEBUG : Machine : "twitch_client:" section not found in machine configuration, so the TwitchBot will not be used.
+2025-02-02 15:37:17,487 : DEBUG : Machine : "virtual_segment_display_connector:" section not found in machine configuration, so the VirtualSegmentDisplayConnector will not be used.
+2025-02-02 15:37:17,487 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2025-02-02 15:37:17,487 : DEBUG : ShowController : Loading show: flash
+2025-02-02 15:37:17,488 : DEBUG : ShowController : Loading show: on
+2025-02-02 15:37:17,488 : DEBUG : ShowController : Loading show: off
+2025-02-02 15:37:17,488 : DEBUG : ShowController : Loading show: led_color
+2025-02-02 15:37:17,488 : DEBUG : ShowController : Loading show: bl_color
+2025-02-02 15:37:17,489 : DEBUG : ShowController : Loading show: flash_color
+2025-02-02 15:37:17,489 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2025-02-02 15:37:17,489 : DEBUG : ball_device.bd_trough : SC: Counted 4 balls. Active switches: [<switch.s_trough1>, <switch.s_trough3>, <switch.s_trough2>, <switch.s_trough4>]. Old: 4
+2025-02-02 15:37:17,489 : INFO : BallController : Initial balls found: 4
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_plunger'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_plunger_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cave'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_catapult'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_hidden_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,491 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_ramp2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_falling_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_ramp1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_high_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_ramp_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,492 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_highline'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_ramp2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_door'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_flipper_right'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_ramp1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_down_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_flipper_left'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_highline'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_catapult_spinner'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,493 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_high_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_door'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_high_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2025-02-02 15:37:17,494 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2025-02-02 15:37:17,517 : INFO : ball_device.bd_trough : BCH: Count is unstable. Trying to reorder balls.
+2025-02-02 15:37:17,517 : WARNING : ball_device.bd_trough : Cannot reorder device because eject_coil_reorder_pulse is not configured
+2025-02-02 15:37:17,517 : INFO : ball_device.bd_trough : BCH: Repulse done. Waiting for balls to settle.
+2025-02-02 15:37:17,517 : INFO : ball_device.bd_trough : BCH: Reordered count: 4
+2025-02-02 15:37:17,518 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2025-02-02 15:37:17,518 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2025-02-02 15:37:17,527 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2025-02-02 15:37:17,527 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2025-02-02 15:37:17,527 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2025-02-02 15:37:17,527 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2025-02-02 15:37:17,528 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:17,528 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:17,528 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:17,528 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2025-02-02 15:37:17,528 : INFO : Mode.attract : Started. Priority: 10
+2025-02-02 15:37:17,528 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2025-02-02 15:37:17,528 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2025-02-02 15:37:17,529 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2025-02-02 15:37:17,529 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'credits'}
+2025-02-02 15:37:17,529 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:17,536 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2025-02-02 15:37:17,615 : INFO : EventManager : Event: ======'slide_attract_created'====== Args={'_from_bcp': True}
+2025-02-02 15:37:17,616 : INFO : EventManager : Event: ======'slide__removed'====== Args={'_from_bcp': True}
+2025-02-02 15:37:17,616 : INFO : EventManager : Event: ======'slide_attract_active'====== Args={'original_context': 'attract', 'original_calling_context': 'mode_attract_started', 'priority': 10.0, 'cmd': 'slides_play', '_from_bcp': True}
+2025-02-02 15:37:19,029 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:19,029 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:19,029 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:19,029 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:19,029 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-02 15:37:19,030 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:19,030 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:19,030 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:20,103 : DEBUG : asciimatics.screen : Processing mouse: 15, 13
+2025-02-02 15:37:20,105 : DEBUG : asciimatics.widgets.frame : New event: MouseEvent (15, 13) 0
+2025-02-02 15:37:20,543 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:20,543 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:20,543 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:20,543 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:20,543 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-02 15:37:20,546 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:20,546 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:20,546 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:21,137 : DEBUG : asciimatics.screen : Processing mouse: 15, 14
+2025-02-02 15:37:21,137 : DEBUG : asciimatics.widgets.frame : New event: MouseEvent (15, 14) 0
+2025-02-02 15:37:22,056 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:22,056 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:22,056 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:22,056 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:22,056 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logoantenne2'}
+2025-02-02 15:37:22,056 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:22,056 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:22,056 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:22,136 : DEBUG : asciimatics.screen : Processing key: 77
+2025-02-02 15:37:22,136 : DEBUG : asciimatics.widgets.frame : New event: KeyboardEvent: 119
+2025-02-02 15:37:22,136 : DEBUG : asciimatics.screen : Processing key: 77
+2025-02-02 15:37:22,137 : DEBUG : asciimatics.screen : Processing mouse: 0, 13
+2025-02-02 15:37:22,137 : DEBUG : asciimatics.widgets.frame : New event: MouseEvent (0, 13) 0
+2025-02-02 15:37:22,497 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-02 15:37:22,497 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-02 15:37:22,497 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'mpf_logo'}
+2025-02-02 15:37:22,497 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:22,629 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-02 15:37:22,912 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-02 15:37:22,912 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-02 15:37:22,913 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'logogrendizer'}
+2025-02-02 15:37:22,913 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:23,062 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-02 15:37:23,244 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-02 15:37:23,246 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-02 15:37:23,246 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'credits'}
+2025-02-02 15:37:23,246 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:23,362 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-02 15:37:23,495 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-02 15:37:23,496 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-02 15:37:23,496 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'logoantenne2'}
+2025-02-02 15:37:23,496 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:23,644 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-02 15:37:25,006 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:25,006 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:25,006 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:25,006 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:25,006 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-02 15:37:25,006 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:25,006 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:25,006 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:26,518 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:26,518 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:26,518 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:26,518 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:26,518 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-02 15:37:26,518 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:26,518 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:26,518 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:28,023 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:28,023 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:28,023 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:28,023 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:28,023 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-02 15:37:28,024 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:28,024 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:28,024 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:28,947 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:29,085 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:29,379 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:29,496 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:29,519 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:29,519 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:29,519 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:29,519 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:29,519 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logoantenne2'}
+2025-02-02 15:37:29,519 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:29,520 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:29,520 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:29,812 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:29,947 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:30,117 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:30,246 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:30,397 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:30,481 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:30,597 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:30,682 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:30,779 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:30,881 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:30,962 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:31,042 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:31,042 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:31,042 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:31,042 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:31,042 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-02 15:37:31,043 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:31,043 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:31,045 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:31,062 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:31,162 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:31,262 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:31,329 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:31,430 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:31,530 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:31,613 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:31,715 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:31,779 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:31,881 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:31,964 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:32,063 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:32,129 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:32,231 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:32,281 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:32,379 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:32,450 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:32,558 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:32,558 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:32,558 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:32,558 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:32,558 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-02 15:37:32,559 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:32,559 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:32,559 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:32,563 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:32,630 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:32,729 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:32,813 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:32,914 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:32,979 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:33,101 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:33,162 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:33,263 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:33,348 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:33,449 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:33,514 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:33,613 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:33,680 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:33,779 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:33,863 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:33,963 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:34,046 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:34,046 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:34,046 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:34,046 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:34,046 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:34,046 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-02 15:37:34,047 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:34,047 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:34,047 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:34,117 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:34,213 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:34,296 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:34,397 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:34,462 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:34,564 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:34,662 : INFO : SwitchController : <<<<<<< 's_plunger' active >>>>>>>
+2025-02-02 15:37:34,746 : INFO : SwitchController : <<<<<<< 's_plunger' inactive >>>>>>>
+2025-02-02 15:37:35,556 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:35,556 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:35,556 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:35,556 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:35,557 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logoantenne2'}
+2025-02-02 15:37:35,557 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:35,557 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:35,557 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:37,067 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:37,067 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:37,067 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:37,067 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:37,072 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-02 15:37:37,073 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:37,073 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:37,073 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:38,120 : DEBUG : asciimatics.screen : Processing mouse: 45, 12
+2025-02-02 15:37:38,120 : DEBUG : asciimatics.widgets.frame : New event: MouseEvent (45, 12) 0
+2025-02-02 15:37:38,120 : DEBUG : asciimatics.screen : Processing mouse: 45, 12
+2025-02-02 15:37:38,120 : DEBUG : asciimatics.widgets.frame : New event: MouseEvent (45, 12) 1
+2025-02-02 15:37:38,120 : DEBUG : asciimatics.widgets.frame : Blurring: [<asciimatics.widgets.frame.Frame object at 0x000002B193ADE5D0>]
+2025-02-02 15:37:38,121 : DEBUG : asciimatics.screen : Processing mouse: 45, 12
+2025-02-02 15:37:38,121 : DEBUG : asciimatics.widgets.frame : New event: MouseEvent (45, 12) 4
+2025-02-02 15:37:38,121 : DEBUG : asciimatics.widgets.frame : Blurring: [<asciimatics.widgets.frame.Frame object at 0x000002B193ADE5D0>]
+2025-02-02 15:37:38,121 : DEBUG : asciimatics.screen : Processing mouse: 45, 12
+2025-02-02 15:37:38,121 : DEBUG : asciimatics.widgets.frame : New event: MouseEvent (45, 12) 0
+2025-02-02 15:37:38,578 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-02 15:37:38,578 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-02 15:37:38,578 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:38,578 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-02 15:37:38,578 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-02 15:37:38,579 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-02 15:37:38,579 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:38,579 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-02 15:37:38,635 : INFO : Machine : Shutting down...
+2025-02-02 15:37:38,635 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-02-02 15:37:38,636 : DEBUG : ball_device.bd_trough : Stopping ball device
+2025-02-02 15:37:38,637 : INFO : root : MPF run loop ended.

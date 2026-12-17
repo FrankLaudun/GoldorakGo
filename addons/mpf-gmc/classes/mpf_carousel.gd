@@ -26,21 +26,26 @@ func _ready():
 		carousel_name = self.name
 	if not carousel_name in MPF.game.active_modes and OS.has_feature("debug"):
 		self.log.warning("No active mode '%s', carousel will not function until that mode is active.", [carousel_name])
-	MPF.server.item_highlighted.connect(self._on_item_highlighted)
-	self.log.debug("Carousel active and waiting for 'carousel=%s' item_highlighted events.", carousel_name)
+	MPF.server.carousel_item_highlighted.connect(self._on_item_highlighted)
+	var last_item = MPF.server.last_carousel_item_highlighted
+	if last_item.get("carousel") == carousel_name:
+		_on_item_highlighted(last_item)
 
 func _on_item_highlighted(payload: Dictionary) -> void:
 	if payload.get("carousel") != self.carousel_name:
-		self.log.debug("carousel_name does not match item_highlighted carousel name '%s', ignoring.", payload.get("carousel"))
+		self.log.debug("GMC node carousel_name does not match carousel_item_highlighted parameter carousel '%s', ignoring.", payload.get("carousel"))
 		return
+
 	self.log.debug("Carousel looking for child matching name '%s'", payload.item)
-	var found_child := false
+
 	for c in self.get_children():
+		c.show()
+
+		var tint = c.modulate
 		if c.name == payload.item:
-			self.log.debug("Showing carousel child '%s'", c.name)
-			found_child = true
-			c.show()
+			tint.a = 1.0
+			self.log.debug("Showing selected carousel child '%s'", c.name)
 		else:
-			c.hide()
-	if not found_child:
-		self.log.warning("Carousel could not find a child named '%s' to highlight.", payload.item)
+			tint.a = 0.65
+
+		c.modulate = tint

@@ -1,0 +1,13 @@
+2025-02-11 17:47:07,340 : INFO : root : Loading config.
+2025-02-11 17:47:07,345 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-02-11 17:47:07,346 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-02-11 17:47:07,475 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-11 17:47:07,476 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1d9faf2d7b9f11631f1b31b591009b84.mpf_cache
+2025-02-11 17:47:07,478 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-11 17:47:07,479 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\modes\base\config\base.yaml
+2025-02-11 17:47:07,480 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\base\config\base.yaml.
+2025-02-11 17:47:07,493 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\modes\base\config\base.yaml
+2025-02-11 17:47:07,495 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\1017fa373065ec9f1c1c77ab770d8559.mpf_cache
+2025-02-11 17:47:07,496 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\modes\hero_select\config\hero_select.yaml
+2025-02-11 17:47:07,496 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\hero_select\config\hero_select.yaml.
+2025-02-11 17:47:07,509 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\modes\hero_select\config\hero_select.yaml

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bgma7ugorkiq2"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_5ug7k"]
+[ext_resource type="Texture2D" uid="uid://colnv6rr4svow" path="res://slides/basebackground.png" id="2_032mj"]
+[ext_resource type="FontFile" uid="uid://df8l81qo7spv4" path="res://fonts/Staccato 555 BT.ttf" id="3_b374q"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="3_wys34"]
+
+[node name="BaseSlide" type="Control" unique_id=594646508]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1605.0
+offset_bottom = 490.0
+script = ExtResource("1_5ug7k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=12594547]
+position = Vector2(802.5, 245)
+texture = ExtResource("2_032mj")
+
+[node name="MPFVariable" type="Label" parent="." unique_id=669344740]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -0.000213623
+offset_top = -11.5
+offset_right = -0.000244141
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_constants/shadow_offset_x = 15
+theme_override_constants/shadow_offset_y = 15
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("3_b374q")
+theme_override_font_sizes/font_size = 200
+text = "1,000,000,000"
+horizontal_alignment = 1
+script = ExtResource("3_wys34")

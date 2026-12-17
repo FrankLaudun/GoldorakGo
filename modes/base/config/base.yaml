@@ -4,9 +4,9 @@
 # and stops at the end of each ball.
 
 mode:
-  start_events: base_start
+  start_events: ball_starting
   stop_events: ball_will_end
   priority: 100
 
 slide_player:
-  mode_base_started: base
+  mode_base_started: base_slide

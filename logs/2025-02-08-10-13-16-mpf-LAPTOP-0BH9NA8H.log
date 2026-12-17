@@ -1,0 +1,428 @@
+2025-02-08 10:13:16,852 : INFO : root : Loading config.
+2025-02-08 10:13:16,858 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-02-08 10:13:16,858 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-02-08 10:13:16,972 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-08 10:13:16,973 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1d9faf2d7b9f11631f1b31b591009b84.mpf_cache
+2025-02-08 10:13:16,973 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-02-08 10:13:16,975 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1017fa373065ec9f1c1c77ab770d8559.mpf_cache
+2025-02-08 10:13:16,976 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\7dd4b4dae84c8653f89eb423d93f8be4.mpf_cache
+2025-02-08 10:13:16,976 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\4baacebd1e4eec0906a7f312a6f5c6c6.mpf_cache
+2025-02-08 10:13:16,977 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\43a539efe50bae82d9020ed175138d53.mpf_cache
+2025-02-08 10:13:16,978 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\a33e85a488e0186d915a27b5df623a5e.mpf_cache
+2025-02-08 10:13:16,979 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev6
+2025-02-08 10:13:16,979 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-02-08-10-13-16-mpf-LAPTOP-0BH9NA8H.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-02-08-10-13-16-mpf-LAPTOP-0BH9NA8H.log'}
+2025-02-08 10:13:16,980 : INFO : Machine : MPF path: C:\Users\frank\mpf\Lib\site-packages\mpf
+2025-02-08 10:13:16,980 : INFO : Machine : Machine path: C:\Users\frank\Documents\GoldorakGo
+2025-02-08 10:13:16,980 : INFO : Machine : Platform: win32
+2025-02-08 10:13:16,980 : INFO : Machine : Python executable location: C:\Users\frank\mpf\Scripts\python.exe
+2025-02-08 10:13:16,980 : INFO : Machine : Python version: 3.12.8 (64-bit)
+2025-02-08 10:13:16,982 : INFO : Machine : Initializing MPF...
+2025-02-08 10:13:17,076 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,099 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,099 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,099 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,100 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.8', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,258 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,258 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,258 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,258 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,258 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,258 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-02-08-10-13-16-mpf-LAPTOP-0BH9NA8H.log', 'prev_value': None, 'change': True}
+2025-02-08 10:13:17,258 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-02-08 10:13:17,295 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-02-08 10:13:17,296 : INFO : SwitchController : Found active switch: ('1-0-36', <Platform.Virtual>) <switch.s_trough1>
+2025-02-08 10:13:17,296 : INFO : SwitchController : Found active switch: ('1-0-37', <Platform.Virtual>) <switch.s_trough2>
+2025-02-08 10:13:17,296 : INFO : SwitchController : Found active switch: ('1-0-38', <Platform.Virtual>) <switch.s_trough3>
+2025-02-08 10:13:17,296 : INFO : SwitchController : Found active switch: ('1-0-39', <Platform.Virtual>) <switch.s_trough4>
+2025-02-08 10:13:17,299 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2025-02-08 10:13:17,300 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2025-02-08 10:13:21,426 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2025-02-08 10:13:21,426 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2025-02-08 10:13:21,427 : INFO : ball_device.bd_trough : BCH: Initial count: 4
+2025-02-08 10:13:21,428 : INFO : ball_device.bd_trough : State: idle
+2025-02-08 10:13:21,428 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2025-02-08 10:13:21,428 : INFO : ball_device.bd_plunger : State: idle
+2025-02-08 10:13:21,429 : INFO : ball_device.bd_catapult : BCH: Initial count: 0
+2025-02-08 10:13:21,429 : INFO : ball_device.bd_catapult : State: idle
+2025-02-08 10:13:21,450 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2025-02-08 10:13:21,452 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2025-02-08 10:13:21,452 : INFO : BallController : Initial balls found: 4
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_catapult'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_catapult_spinner'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cave'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_ramp_target'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_target1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_target2'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_target3'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_target4'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_down_bumper'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_falling_target'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,454 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_flipper_left'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_flipper_right'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_hidden_target'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_high_bumper'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_bumper'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_door'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_high_target'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_highline'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_outlane'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_ramp1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_ramp2'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_target1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_target2'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_middle_target1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_middle_target2'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_plunger'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_plunger_lane'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,455 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_door'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_high_target'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_highline'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_outlane'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_ramp1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_ramp2'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_target1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_target2'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_trough1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_trough2'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_trough3'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_trough4'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 0, 'top': [], 'total': 0}, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_catapult'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_catapult_spinner'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cave'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_ramp_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,456 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_down_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_falling_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_flipper_left'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_flipper_right'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_hidden_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_high_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_door'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_high_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_highline'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_ramp1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_ramp2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,457 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_plunger'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_plunger_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_door'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_high_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_highline'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_ramp1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_ramp2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,458 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,459 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,459 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,459 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,459 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,459 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,459 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,459 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-02-08 10:13:21,459 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2025-02-08 10:13:21,460 : INFO : ball_device.bd_trough : BCH: Count is unstable. Trying to reorder balls.
+2025-02-08 10:13:21,460 : WARNING : ball_device.bd_trough : Cannot reorder device because eject_coil_reorder_pulse is not configured
+2025-02-08 10:13:21,460 : INFO : ball_device.bd_trough : BCH: Repulse done. Waiting for balls to settle.
+2025-02-08 10:13:21,460 : INFO : ball_device.bd_trough : BCH: Reordered count: 4
+2025-02-08 10:13:21,460 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2025-02-08 10:13:21,460 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2025-02-08 10:13:21,466 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2025-02-08 10:13:21,466 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2025-02-08 10:13:21,466 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2025-02-08 10:13:21,466 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2025-02-08 10:13:21,467 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:21,467 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:21,467 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:21,468 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2025-02-08 10:13:21,468 : INFO : Mode.attract : Started. Priority: 10
+2025-02-08 10:13:21,468 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2025-02-08 10:13:21,468 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2025-02-08 10:13:21,468 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2025-02-08 10:13:21,468 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'credits'}
+2025-02-08 10:13:21,468 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:21,469 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2025-02-08 10:13:21,571 : INFO : EventManager : Event: ======'slide_attract_created'====== Args={'_from_bcp': True}
+2025-02-08 10:13:21,571 : INFO : EventManager : Event: ======'slide__removed'====== Args={'_from_bcp': True}
+2025-02-08 10:13:21,573 : INFO : EventManager : Event: ======'slide_attract_active'====== Args={'original_context': 'attract', 'original_calling_context': 'mode_attract_started', 'priority': 10.0, 'cmd': 'slides_play', '_from_bcp': True}
+2025-02-08 10:13:22,977 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:22,977 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:22,977 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:22,977 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:22,977 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:22,978 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:22,978 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:22,978 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:24,490 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:24,490 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:24,490 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:24,490 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:24,490 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-08 10:13:24,491 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:24,491 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:24,491 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:24,815 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:24,815 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:24,816 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:24,816 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:24,961 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:25,395 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:25,395 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:25,396 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'credits'}
+2025-02-08 10:13:25,396 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:25,528 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:25,897 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:25,897 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:25,897 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'logoantenne2'}
+2025-02-08 10:13:25,898 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:26,013 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:26,311 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:26,312 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:26,312 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'mpf_logo'}
+2025-02-08 10:13:26,312 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:26,397 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:26,498 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:26,498 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:26,499 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:26,499 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:26,597 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:26,699 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:26,699 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:26,699 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'credits'}
+2025-02-08 10:13:26,699 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:26,796 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:28,221 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:28,221 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:28,221 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:28,221 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:28,221 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:28,221 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:28,221 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:28,221 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:29,734 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:29,734 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:29,734 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:29,734 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:29,734 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-08 10:13:29,735 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:29,735 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:29,735 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:31,248 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:31,248 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:31,248 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:31,248 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:31,248 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logoantenne2'}
+2025-02-08 10:13:31,249 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:31,249 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:31,249 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:32,755 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:32,755 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:32,755 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:32,755 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:32,755 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-08 10:13:32,757 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:32,757 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:32,757 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:34,265 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:34,265 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:34,265 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:34,265 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:34,265 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:34,266 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:34,266 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:34,266 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:35,774 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:35,774 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:35,774 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:35,774 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:35,774 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-08 10:13:35,775 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:35,775 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:35,775 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:37,290 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:37,290 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:37,290 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:37,290 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:37,290 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logoantenne2'}
+2025-02-08 10:13:37,291 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:37,291 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:37,291 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:38,804 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:38,804 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:38,804 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:38,804 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:38,804 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-08 10:13:38,805 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:38,805 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:38,805 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:40,313 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:40,313 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:40,313 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:40,313 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:40,313 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:40,314 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:40,314 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:40,314 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:41,827 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:41,827 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:41,827 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:41,827 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:41,828 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-08 10:13:41,828 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:41,829 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:41,829 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:43,337 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:43,337 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:43,337 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:43,337 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:43,337 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logoantenne2'}
+2025-02-08 10:13:43,338 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:43,338 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:43,338 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:44,851 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:44,851 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:44,851 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:44,851 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:44,851 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-08 10:13:44,852 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:44,852 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:44,852 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:46,363 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:46,363 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:46,363 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:46,363 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:46,363 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:46,365 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:46,365 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:46,365 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:47,081 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:47,082 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:47,082 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'credits'}
+2025-02-08 10:13:47,083 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:47,199 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:47,430 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:47,430 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:47,430 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'logoantenne2'}
+2025-02-08 10:13:47,431 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:47,547 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:47,696 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:47,696 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:47,696 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'mpf_logo'}
+2025-02-08 10:13:47,698 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:47,779 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:47,916 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:47,916 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:47,916 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:47,916 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:47,999 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:48,096 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:48,096 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:48,096 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'credits'}
+2025-02-08 10:13:48,098 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:48,198 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:48,281 : INFO : SwitchController : <<<<<<< 's_flipper_left' active >>>>>>>
+2025-02-08 10:13:48,282 : INFO : EventManager : Event: ======'s_flipper_left_active'====== Args={}
+2025-02-08 10:13:48,282 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'backwards', 'item': 'logoantenne2'}
+2025-02-08 10:13:48,282 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:48,380 : INFO : SwitchController : <<<<<<< 's_flipper_left' inactive >>>>>>>
+2025-02-08 10:13:49,787 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:49,787 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:49,787 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:49,787 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:49,787 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-08 10:13:49,787 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:49,787 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:49,787 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:51,298 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:51,298 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:51,298 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:51,298 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:51,298 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:51,299 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:51,299 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:51,299 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:52,803 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:52,803 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:52,803 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:52,803 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:52,803 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-08 10:13:52,803 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:52,803 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:52,803 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:54,307 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:54,307 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:54,307 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:54,307 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:54,307 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logoantenne2'}
+2025-02-08 10:13:54,308 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:54,308 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:54,308 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:55,812 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:55,812 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:55,812 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:55,812 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:55,812 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-08 10:13:55,813 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:55,813 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:55,813 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:57,325 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:57,325 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:57,325 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:57,325 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:57,325 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-08 10:13:57,326 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:57,326 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:57,326 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:58,837 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:13:58,837 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:13:58,837 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:58,837 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:13:58,837 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2025-02-08 10:13:58,837 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:13:58,838 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:13:58,838 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:14:00,349 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:14:00,349 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:14:00,349 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:14:00,349 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:14:00,349 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logoantenne2'}
+2025-02-08 10:14:00,350 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:14:00,350 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:14:00,350 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:14:01,861 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:14:01,861 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:14:01,861 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:14:01,861 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:14:01,862 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2025-02-08 10:14:01,862 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:14:01,862 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:14:01,862 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:14:03,374 : INFO : Timer.attract_carousel_timer : Timer Complete
+2025-02-08 10:14:03,374 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2025-02-08 10:14:03,374 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:14:03,374 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2025-02-08 10:14:03,374 : INFO : EventManager : Event: ======'item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'logogrendizer'}
+2025-02-08 10:14:03,375 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2025-02-08 10:14:03,375 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:14:03,375 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2025-02-08 10:14:04,512 : INFO : Machine : Shutting down...
+2025-02-08 10:14:04,512 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-02-08 10:14:04,516 : INFO : root : MPF run loop ended.

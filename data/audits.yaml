@@ -1,51 +1,50 @@
 events:
   game_ended: 0
-  game_started: 72
+  game_started: 90
 missing_switches:
-  s_catapult: 72
-  s_catapult_spinner: 72
-  s_cave: 72
-  s_central_ramp_target: 72
-  s_central_target1: 72
-  s_central_target2: 72
-  s_central_target3: 72
-  s_central_target4: 72
-  s_down_bumper: 72
-  s_falling_target: 72
-  s_fire_button: 41
-  s_flipper_right: 13
-  s_hidden_target: 72
-  s_high_bumper: 72
-  s_left_bumper: 72
-  s_left_door: 72
-  s_left_high_target: 72
-  s_left_highline: 72
-  s_left_inlane: 72
-  s_left_outlane: 72
-  s_left_ramp1: 72
-  s_left_ramp2: 72
-  s_left_slingshot: 72
-  s_left_target1: 72
-  s_left_target2: 72
-  s_middle_target1: 72
-  s_middle_target2: 72
-  s_plunger: 72
-  s_plunger_lane: 72
-  s_right_door: 72
-  s_right_high_target: 72
-  s_right_highline: 72
-  s_right_inlane: 72
-  s_right_outlane: 72
-  s_right_ramp1: 72
-  s_right_ramp2: 72
-  s_right_slingshot: 72
-  s_right_target1: 72
-  s_right_target2: 72
-  s_trough1: 72
-  s_trough2: 72
-  s_trough3: 72
-  s_trough4: 72
-  start_button: 66
+  s_catapult: 90
+  s_catapult_spinner: 90
+  s_cave: 90
+  s_central_ramp_target: 90
+  s_central_target1: 90
+  s_central_target2: 90
+  s_central_target3: 90
+  s_central_target4: 90
+  s_down_bumper: 90
+  s_falling_target: 90
+  s_hidden_target: 90
+  s_high_bumper: 90
+  s_left_bumper: 90
+  s_left_door: 90
+  s_left_high_target: 90
+  s_left_highline: 90
+  s_left_inlane: 90
+  s_left_outlane: 90
+  s_left_ramp1: 90
+  s_left_ramp2: 90
+  s_left_slingshot: 90
+  s_left_target1: 90
+  s_left_target2: 90
+  s_middle_target1: 90
+  s_middle_target2: 90
+  s_plunger: 90
+  s_plunger_lane: 90
+  s_right_door: 90
+  s_right_high_target: 90
+  s_right_highline: 90
+  s_right_inlane: 90
+  s_right_outlane: 90
+  s_right_ramp1: 90
+  s_right_ramp2: 90
+  s_right_slingshot: 90
+  s_right_target1: 90
+  s_right_target2: 90
+  s_start_button: 12
+  s_trough1: 90
+  s_trough2: 90
+  s_trough3: 90
+  s_trough4: 90
+  start_button: 67
 player:
   score:
     average: 0
@@ -62,9 +61,9 @@ switches:
   s_central_target4: 0
   s_down_bumper: 0
   s_falling_target: 0
-  s_fire_button: 0
-  s_flipper_left: 81
-  s_flipper_right: 43
+  s_fire_button: 8
+  s_flipper_left: 147
+  s_flipper_right: 149
   s_hidden_target: 0
   s_high_bumper: 0
   s_left_bumper: 0
@@ -92,7 +91,7 @@ switches:
   s_right_slingshot: 0
   s_right_target1: 0
   s_right_target2: 0
-  s_start_button: 145
+  s_start_button: 155
   s_trough1: 0
   s_trough2: 0
   s_trough3: 0

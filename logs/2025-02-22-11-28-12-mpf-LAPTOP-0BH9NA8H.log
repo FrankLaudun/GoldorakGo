@@ -1,0 +1,8 @@
+2025-02-22 11:28:12,553 : INFO : root : Loading config.
+2025-02-22 11:28:12,569 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-02-22 11:28:12,569 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-02-22 11:28:12,682 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\modes\attract\config\attract.yaml
+2025-02-22 11:28:12,682 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml.
+2025-02-22 11:28:12,684 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2025-02-22 11:28:12,684 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\attract\config\attract.yaml.
+2025-02-22 11:28:12,686 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\modes\attract\config\attract.yaml

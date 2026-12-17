@@ -1,0 +1,50 @@
+2025-01-22 10:29:36,903 : INFO : root : Loading config.
+2025-01-22 10:29:36,914 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-01-22 10:29:36,915 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-01-22 10:29:36,915 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2025-01-22 10:29:36,937 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2025-01-22 10:29:36,937 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\config\config.yaml.
+2025-01-22 10:29:36,940 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-01-22 10:29:36,950 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_ball_devices.yaml
+2025-01-22 10:29:36,961 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2025-01-22 10:29:36,974 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_coils.yaml
+2025-01-22 10:29:36,988 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_lights.yaml
+2025-01-22 10:29:36,991 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-01-22 10:29:37,090 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-01-22 10:29:37,099 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1d9faf2d7b9f11631f1b31b591009b84.mpf_cache
+2025-01-22 10:29:37,106 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-01-22 10:29:37,107 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\4baacebd1e4eec0906a7f312a6f5c6c6.mpf_cache
+2025-01-22 10:29:37,115 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\43a539efe50bae82d9020ed175138d53.mpf_cache
+2025-01-22 10:29:37,125 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\a33e85a488e0186d915a27b5df623a5e.mpf_cache
+2025-01-22 10:29:37,132 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev6
+2025-01-22 10:29:37,132 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-01-22-10-29-36-mpf-LAPTOP-0BH9NA8H.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-01-22-10-29-36-mpf-LAPTOP-0BH9NA8H.log'}
+2025-01-22 10:29:37,132 : INFO : Machine : MPF path: C:\Users\frank\mpf\Lib\site-packages\mpf
+2025-01-22 10:29:37,132 : INFO : Machine : Machine path: C:\Users\frank\Documents\GoldorakGo
+2025-01-22 10:29:37,133 : INFO : Machine : Platform: win32
+2025-01-22 10:29:37,133 : INFO : Machine : Python executable location: C:\Users\frank\mpf\Scripts\python.exe
+2025-01-22 10:29:37,133 : INFO : Machine : Python version: 3.12.8 (64-bit)
+2025-01-22 10:29:37,135 : INFO : Machine : Initializing MPF...
+2025-01-22 10:29:37,410 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,442 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,442 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,442 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,443 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.8', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,534 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,535 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,535 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,535 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,535 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,535 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-01-22-10-29-36-mpf-LAPTOP-0BH9NA8H.log', 'prev_value': None, 'change': True}
+2025-01-22 10:29:37,535 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-01-22 10:29:37,573 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-01-22 10:29:37,573 : INFO : SwitchController : Found active switch: ('1-0-34', <Platform.SmartVirtual>) <switch.s_trough1>
+2025-01-22 10:29:37,573 : INFO : SwitchController : Found active switch: ('1-0-35', <Platform.SmartVirtual>) <switch.s_trough2>
+2025-01-22 10:29:37,573 : INFO : SwitchController : Found active switch: ('1-0-36', <Platform.SmartVirtual>) <switch.s_trough3>
+2025-01-22 10:29:37,573 : INFO : SwitchController : Found active switch: ('1-0-37', <Platform.SmartVirtual>) <switch.s_trough4>
+2025-01-22 10:29:37,577 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2025-01-22 10:29:37,580 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2025-01-22 10:29:42,626 : INFO : Machine : Starting the main run loop with active modes: []
+2025-01-22 10:29:42,627 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2025-01-22 10:29:42,627 : INFO : Machine : Shutting down...
+2025-01-22 10:29:42,628 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-01-22 10:29:43,656 : INFO : root : MPF run loop ended.

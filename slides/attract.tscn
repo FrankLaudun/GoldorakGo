@@ -14,10 +14,13 @@
 [node name="Attract" type="Control"]
 layout_mode = 3
 anchors_preset = 0
+offset_right = 1605.0
+offset_bottom = 490.0
 script = ExtResource("1_q4goy")
 
 [node name="attractbackground1" type="Sprite2D" parent="."]
-position = Vector2(800, 250)
+position = Vector2(802.5, 245)
+scale = Vector2(1.00312, 0.98)
 texture = ExtResource("2_ecey2")
 
 [node name="MPFCarousel" type="Control" parent="."]

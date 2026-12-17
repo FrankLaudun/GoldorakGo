@@ -1,0 +1,42 @@
+#config_version=6
+
+mode:
+  start_events: start_hero_select_mode, show_hero_select_mode
+  stop_events: hero_select_item_selected
+  code: mpf.modes.carousel.code.carousel.Carousel
+  priority: 120
+
+mode_settings:
+  selectable_items:
+    - actarus
+    - venusia
+    - alcor
+    - phenicia
+  next_item_events: s_flipper_right_active
+  previous_item_events: s_flipper_left_active
+  select_item_events: s_fire_button_active
+
+slide_player:
+  mode_hero_select_started: hero_select
+
+variable_player:
+  hero_select_actarus_highlighted:
+    highlighted_hero:
+      string: "actarus"
+      action: set
+  hero_select_venusia_highlighted:
+    highlighted_hero:
+      string: "venusia"
+      action: set
+  hero_select_phenicia_highlighted:
+    highlighted_hero:
+      string: "phenicia"
+      action: set
+  hero_select_alcor_highlighted:
+    highlighted_hero:
+      string: "alcor"
+      action: set
+
+event_player:
+  s_fire_button_active: hero_selected
+  hero_selected: base_start

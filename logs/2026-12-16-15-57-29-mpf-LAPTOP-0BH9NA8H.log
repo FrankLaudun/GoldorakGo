@@ -1,0 +1,63 @@
+2026-12-16 15:57:29,459 : INFO : root : Loading config.
+2026-12-16 15:57:29,459 : INFO : root : Raw command line: -xt
+2026-12-16 15:57:29,516 : INFO : ConfigProcessor : Config spec file cache created: C:\Users\frank\AppData\Local\Temp\config_spec.mpf_cache
+2026-12-16 15:57:29,516 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-16 15:57:29,516 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf081-env\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-12-16 15:57:29,526 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf081-env\Lib\site-packages\mpf\mpfconfig.yaml
+2026-12-16 15:57:29,526 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\config\config.yaml.
+2026-12-16 15:57:29,526 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2026-12-16 15:57:29,540 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_ball_devices.yaml
+2026-12-16 15:57:29,544 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2026-12-16 15:57:29,547 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_coils.yaml
+2026-12-16 15:57:29,550 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_lights.yaml
+2026-12-16 15:57:29,550 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\b6d2fb9d50e6eea6fbffb1c7f395cb82.mpf_cache
+2026-12-16 15:57:29,746 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf081-env\Lib\site-packages\mpf\modes\attract\config\attract.yaml.
+2026-12-16 15:57:29,748 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf081-env\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2026-12-16 15:57:29,748 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\attract\config\attract.yaml.
+2026-12-16 15:57:29,749 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\modes\attract\config\attract.yaml
+2026-12-16 15:57:29,750 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\6c62b32d80590ec1f3a69cada1d2e7cb.mpf_cache
+2026-12-16 15:57:29,751 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf081-env\Lib\site-packages\mpf\modes\game\config\game.yaml.
+2026-12-16 15:57:29,752 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf081-env\Lib\site-packages\mpf\modes\game\config\game.yaml
+2026-12-16 15:57:29,753 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\c34ae896c1c2511a0c304aa1cafc0a94.mpf_cache
+2026-12-16 15:57:29,753 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\6c62b32d80590ec1f3a69cada1d2e7cb.mpf_cache
+2026-12-16 15:57:29,776 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\base\config\base.yaml.
+2026-12-16 15:57:29,776 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\modes\base\config\base.yaml
+2026-12-16 15:57:29,776 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\1017fa373065ec9f1c1c77ab770d8559.mpf_cache
+2026-12-16 15:57:29,776 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\hero_select\config\hero_select.yaml.
+2026-12-16 15:57:29,776 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\modes\hero_select\config\hero_select.yaml
+2026-12-16 15:57:29,776 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\7dd4b4dae84c8653f89eb423d93f8be4.mpf_cache
+2026-12-16 15:57:29,776 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\modes\player_hero_select\config\player_hero_select.yaml.
+2026-12-16 15:57:29,776 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\modes\player_hero_select\config\player_hero_select.yaml
+2026-12-16 15:57:29,789 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\0492333b0196c68ff85c52a1ee880c6f.mpf_cache
+2026-12-16 15:57:29,790 : INFO : Machine : Mission Pinball Framework Core Engine v0.81.0
+2026-12-16 15:57:29,790 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'echo_args': True, 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-12-16-15-57-29-mpf-LAPTOP-0BH9NA8H.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2026-12-16-15-57-29-mpf-LAPTOP-0BH9NA8H.log'}
+2026-12-16 15:57:29,790 : INFO : Machine : MPF path: C:\Users\frank\mpf081-env\Lib\site-packages\mpf
+2026-12-16 15:57:29,790 : INFO : Machine : Machine path: C:\Users\frank\Documents\GoldorakGo
+2026-12-16 15:57:29,790 : INFO : Machine : Platform: win32
+2026-12-16 15:57:29,790 : INFO : Machine : Python executable location: C:\Users\frank\mpf081-env\Scripts\python.exe
+2026-12-16 15:57:29,790 : INFO : Machine : Python version: 3.12.8 (64-bit)
+2026-12-16 15:57:29,792 : INFO : Machine : Initializing MPF...
+2026-12-16 15:57:30,316 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,375 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,375 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.81.0', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,375 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.81.0, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,375 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.8', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,557 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26300-SP0', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,557 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,557 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,557 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26300', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,557 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,557 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2026-12-16-15-57-29-mpf-LAPTOP-0BH9NA8H.log', 'prev_value': None, 'change': True}
+2026-12-16 15:57:30,557 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-12-16 15:57:30,643 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-12-16 15:57:30,643 : INFO : SwitchController : Found active switch: ('1-0-36', <Platform.Virtual>) <switch.s_trough1>
+2026-12-16 15:57:30,643 : INFO : SwitchController : Found active switch: ('1-0-37', <Platform.Virtual>) <switch.s_trough2>
+2026-12-16 15:57:30,643 : INFO : SwitchController : Found active switch: ('1-0-38', <Platform.Virtual>) <switch.s_trough3>
+2026-12-16 15:57:30,643 : INFO : SwitchController : Found active switch: ('1-0-39', <Platform.Virtual>) <switch.s_trough4>
+2026-12-16 15:57:30,643 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2026-12-16 15:57:30,643 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2026-12-16 16:01:12,374 : ERROR : Machine : SIGINT received
+2026-12-16 16:01:12,379 : INFO : Machine : Shutting down...
+2026-12-16 16:01:12,379 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-12-16 16:01:13,395 : ERROR : Machine : MPF Initialization was interrupted or aborted before completing.
+2026-12-16 16:01:13,395 : INFO : root : MPF run loop ended.

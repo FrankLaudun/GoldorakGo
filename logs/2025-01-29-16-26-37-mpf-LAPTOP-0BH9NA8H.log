@@ -1,0 +1,78 @@
+2025-01-29 16:26:37,020 : INFO : root : Loading config.
+2025-01-29 16:26:37,027 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-01-29 16:26:37,029 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-01-29 16:26:37,029 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2025-01-29 16:26:37,045 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2025-01-29 16:26:37,045 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\config\config.yaml.
+2025-01-29 16:26:37,048 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2025-01-29 16:26:37,048 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_ball_devices.yaml
+2025-01-29 16:26:37,048 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2025-01-29 16:26:37,056 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_coils.yaml
+2025-01-29 16:26:37,056 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_lights.yaml
+2025-01-29 16:26:37,056 : INFO : ConfigProcessor : Config file cache created: C:\Users\frank\AppData\Local\Temp\11024b1f50de43be8f6d62152a6bef0c.mpf_cache
+2025-01-29 16:26:37,170 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-01-29 16:26:37,171 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1d9faf2d7b9f11631f1b31b591009b84.mpf_cache
+2025-01-29 16:26:37,173 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c5abcb1ad0384a98fbc43eef87f6faf2.mpf_cache
+2025-01-29 16:26:37,173 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1017fa373065ec9f1c1c77ab770d8559.mpf_cache
+2025-01-29 16:26:37,173 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev6
+2025-01-29 16:26:37,173 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-01-29-16-26-37-mpf-LAPTOP-0BH9NA8H.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-01-29-16-26-37-mpf-LAPTOP-0BH9NA8H.log'}
+2025-01-29 16:26:37,173 : INFO : Machine : MPF path: C:\Users\frank\mpf\Lib\site-packages\mpf
+2025-01-29 16:26:37,173 : INFO : Machine : Machine path: C:\Users\frank\Documents\GoldorakGo
+2025-01-29 16:26:37,173 : INFO : Machine : Platform: win32
+2025-01-29 16:26:37,173 : INFO : Machine : Python executable location: C:\Users\frank\mpf\Scripts\python.exe
+2025-01-29 16:26:37,173 : INFO : Machine : Python version: 3.12.8 (64-bit)
+2025-01-29 16:26:37,188 : INFO : Machine : Initializing MPF...
+2025-01-29 16:26:37,272 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,306 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,306 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,306 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev6, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,306 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.8', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,393 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,393 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,393 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,393 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,393 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,393 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2025-01-29-16-26-37-mpf-LAPTOP-0BH9NA8H.log', 'prev_value': None, 'change': True}
+2025-01-29 16:26:37,393 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-01-29 16:26:37,411 : ERROR : asyncio : Exception in callback EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...dictionary.")>) at C:\Users\frank\mpf\Lib\site-packages\mpf\core\events.py:124
+handle: <Handle EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...dictionary.")>) at C:\Users\frank\mpf\Lib\site-packages\mpf\core\events.py:124>
+Traceback (most recent call last):
+  File "C:\Users\frank\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\device_manager.py", line 85, in _load_device_modules
+    self.machine.mode_controller.create_mode_devices()
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\mode_controller.py", line 81, in create_mode_devices
+    mode.create_mode_devices()
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\mode.py", line 425, in create_mode_devices
+    self.machine.device_manager.create_devices(
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\device_manager.py", line 123, in create_devices
+    self.raise_config_error("Device {}:'{}' does not have a valid config. Expected a dictionary.".format(
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\logging.py", line 175, in raise_config_error
+    raise ConfigFileError(msg, error_no, self.log.name if self.log else "", context, self._url_base) \
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in DeviceManager: Device shot_profiles:'loop' does not have a valid config. Expected a dictionary. Context: shot_profiles.loop Error Code: CFE-DeviceManager-3 (https://missionpinball.org/logs)
+2025-01-29 16:26:37,411 : INFO : Machine : Starting the main run loop with active modes: []
+2025-01-29 16:26:37,411 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2025-01-29 16:26:37,411 : INFO : Machine : Shutting down...
+2025-01-29 16:26:37,411 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-01-29 16:26:38,419 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\machine.py", line 808, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\frank\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\device_manager.py", line 85, in _load_device_modules
+    self.machine.mode_controller.create_mode_devices()
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\mode_controller.py", line 81, in create_mode_devices
+    mode.create_mode_devices()
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\mode.py", line 425, in create_mode_devices
+    self.machine.device_manager.create_devices(
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\device_manager.py", line 123, in create_devices
+    self.raise_config_error("Device {}:'{}' does not have a valid config. Expected a dictionary.".format(
+  File "C:\Users\frank\mpf\Lib\site-packages\mpf\core\logging.py", line 175, in raise_config_error
+    raise ConfigFileError(msg, error_no, self.log.name if self.log else "", context, self._url_base) \
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in DeviceManager: Device shot_profiles:'loop' does not have a valid config. Expected a dictionary. Context: shot_profiles.loop Error Code: CFE-DeviceManager-3 (https://missionpinball.org/logs)
+2025-01-29 16:26:38,419 : INFO : root : MPF run loop ended.
