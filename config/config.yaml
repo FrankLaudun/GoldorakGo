@@ -43,8 +43,9 @@ flippers:
     activation_switch: s_flipper_right
 
 displays:
-  width: 1605
-  height: 490
+  width: 1920
+  height: 720
+
 
 machine:
   balls_installed: 4

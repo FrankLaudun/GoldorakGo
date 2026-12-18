@@ -1,49 +1,50 @@
 events:
   game_ended: 0
-  game_started: 90
+  game_started: 91
 missing_switches:
-  s_catapult: 90
-  s_catapult_spinner: 90
-  s_cave: 90
-  s_central_ramp_target: 90
-  s_central_target1: 90
-  s_central_target2: 90
-  s_central_target3: 90
-  s_central_target4: 90
-  s_down_bumper: 90
-  s_falling_target: 90
-  s_hidden_target: 90
-  s_high_bumper: 90
-  s_left_bumper: 90
-  s_left_door: 90
-  s_left_high_target: 90
-  s_left_highline: 90
-  s_left_inlane: 90
-  s_left_outlane: 90
-  s_left_ramp1: 90
-  s_left_ramp2: 90
-  s_left_slingshot: 90
-  s_left_target1: 90
-  s_left_target2: 90
-  s_middle_target1: 90
-  s_middle_target2: 90
-  s_plunger: 90
-  s_plunger_lane: 90
-  s_right_door: 90
-  s_right_high_target: 90
-  s_right_highline: 90
-  s_right_inlane: 90
-  s_right_outlane: 90
-  s_right_ramp1: 90
-  s_right_ramp2: 90
-  s_right_slingshot: 90
-  s_right_target1: 90
-  s_right_target2: 90
-  s_start_button: 12
-  s_trough1: 90
-  s_trough2: 90
-  s_trough3: 90
-  s_trough4: 90
+  s_catapult: 91
+  s_catapult_spinner: 91
+  s_cave: 91
+  s_central_ramp_target: 91
+  s_central_target1: 91
+  s_central_target2: 91
+  s_central_target3: 91
+  s_central_target4: 91
+  s_down_bumper: 91
+  s_falling_target: 91
+  s_flipper_left: 1
+  s_hidden_target: 91
+  s_high_bumper: 91
+  s_left_bumper: 91
+  s_left_door: 91
+  s_left_high_target: 91
+  s_left_highline: 91
+  s_left_inlane: 91
+  s_left_outlane: 91
+  s_left_ramp1: 91
+  s_left_ramp2: 91
+  s_left_slingshot: 91
+  s_left_target1: 91
+  s_left_target2: 91
+  s_middle_target1: 91
+  s_middle_target2: 91
+  s_plunger: 91
+  s_plunger_lane: 91
+  s_right_door: 91
+  s_right_high_target: 91
+  s_right_highline: 91
+  s_right_inlane: 91
+  s_right_outlane: 91
+  s_right_ramp1: 91
+  s_right_ramp2: 91
+  s_right_slingshot: 91
+  s_right_target1: 91
+  s_right_target2: 91
+  s_start_button: 13
+  s_trough1: 91
+  s_trough2: 91
+  s_trough3: 91
+  s_trough4: 91
   start_button: 67
 player:
   score:
@@ -61,9 +62,9 @@ switches:
   s_central_target4: 0
   s_down_bumper: 0
   s_falling_target: 0
-  s_fire_button: 8
+  s_fire_button: 9
   s_flipper_left: 147
-  s_flipper_right: 149
+  s_flipper_right: 154
   s_hidden_target: 0
   s_high_bumper: 0
   s_left_bumper: 0
