@@ -10,3 +10,7 @@ mode:
 
 slide_player:
   mode_base_started: base_slide
+
+light_player:
+  mode_base_started:
+    l_start: red

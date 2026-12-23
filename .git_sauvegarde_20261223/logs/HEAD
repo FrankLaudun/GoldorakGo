@@ -1,0 +1,30 @@
+0000000000000000000000000000000000000000 7d6ebb670e369a0775937444f53fcb978da52363 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737529019 +0100	clone: from https://github.com/FrankLaudun/GoldorakGo
+7d6ebb670e369a0775937444f53fcb978da52363 66fadbc643efdb9bb55efe42613c83446e2f5b04 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737529309 +0100	commit: changement readme
+66fadbc643efdb9bb55efe42613c83446e2f5b04 304ede84f3f3e4b9819a331d4f3995726a4e538f LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737529867 +0100	commit: initialisation MPF
+304ede84f3f3e4b9819a331d4f3995726a4e538f 9816f55d4b149cb92f88e3ab25f26c9aa848aa9b LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737531624 +0100	commit: installation Godot et GMC
+9816f55d4b149cb92f88e3ab25f26c9aa848aa9b f976c6fe4fc4c1b18520ec700edfb3b137084e8c LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737536474 +0100	commit: attrat mode + musique
+f976c6fe4fc4c1b18520ec700edfb3b137084e8c 789f82cfa49f7f322f18f3686ac86c5d38e7002c LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737540811 +0100	commit: attract mode ok
+789f82cfa49f7f322f18f3686ac86c5d38e7002c 4e23eb54ce26e2b9df926335f8027572db7e4ed2 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737553031 +0100	commit: attract mode avec vidéo et logo, sans timer
+4e23eb54ce26e2b9df926335f8027572db7e4ed2 fbeba7f2e30d7837a27378e4535b4f369513964b LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737553740 +0100	commit: attract mode avec timer
+fbeba7f2e30d7837a27378e4535b4f369513964b 6eec4711f8150a704f5b88d45e060d97062f9b84 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737555260 +0100	commit: attract mode avec derniers scores
+6eec4711f8150a704f5b88d45e060d97062f9b84 01443c4f7ee073cb59533f152e87bb4ad6f0cdee LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737648264 +0100	commit: essai godot base background
+01443c4f7ee073cb59533f152e87bb4ad6f0cdee cfa71432ad639b3ee0ad14ed6083b8e74d21d495 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737727050 +0100	commit: petites modifs
+cfa71432ad639b3ee0ad14ed6083b8e74d21d495 cfa71432ad639b3ee0ad14ed6083b8e74d21d495 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1737903245 +0100	reset: moving to cfa71432ad639b3ee0ad14ed6083b8e74d21d495
+cfa71432ad639b3ee0ad14ed6083b8e74d21d495 80f6f0fb7bde13a497d54c36644dc93e802326ce LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1738165133 +0100	commit: Ajout mode choix des personnages.
+80f6f0fb7bde13a497d54c36644dc93e802326ce fe7a9d56888474369b44dd16ade14108d50a5b9c LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1738221272 +0100	commit: ne lance pas base.yaml
+fe7a9d56888474369b44dd16ade14108d50a5b9c a0f8f2f64a1cffbea4062ab7f0a2e10d0108dbb6 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1738250584 +0100	commit: Ajout mode hero_select
+a0f8f2f64a1cffbea4062ab7f0a2e10d0108dbb6 889c845415bf106254ef54e17eb5145791da332b LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1738312777 +0100	commit: plus de plantage, mode base à refaire
+889c845415bf106254ef54e17eb5145791da332b f04b7a214778762fdfe84779052dcf0dcf72e93b LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1738315459 +0100	commit: mode base sur godot, slide avec player et score
+f04b7a214778762fdfe84779052dcf0dcf72e93b 76b9fd0e44bae04b6684f0f8e43776b6e190d7c4 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1738317086 +0100	commit: godot : petits changements
+76b9fd0e44bae04b6684f0f8e43776b6e190d7c4 25d3cc23720284baf10e10c49315c0a5049f813c LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1738489529 +0100	commit: mise à jour mpf gmc 0.1.3
+25d3cc23720284baf10e10c49315c0a5049f813c c995ed29185320d5c5848de6ae39246b4ed12cc1 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1738508645 +0100	commit: Le bouton start fonction et envoie sur base (score et numéro joueur) - A faire : envoyer sur la sélection des personnages
+c995ed29185320d5c5848de6ae39246b4ed12cc1 c995ed29185320d5c5848de6ae39246b4ed12cc1 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1739006099 +0100	reset: moving to c995ed29185320d5c5848de6ae39246b4ed12cc1
+c995ed29185320d5c5848de6ae39246b4ed12cc1 881a6ff4d0b64e80af59a66dc06e08f711faa9df LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1739114688 +0100	commit: ajout mode multiball_rampes 3 balles avec 3 jackpot différents :
+881a6ff4d0b64e80af59a66dc06e08f711faa9df a9596f13cd789946bf9d16aa6c6a432b6da069c4 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1740322756 +0100	commit: ajout swicth s_fire_button
+a9596f13cd789946bf9d16aa6c6a432b6da069c4 1ec9ed1b5fefb6fb6729c8aa8f7f56d520edde0d LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1740412057 +0100	commit: ajout vidéo dans choix des héros
+1ec9ed1b5fefb6fb6729c8aa8f7f56d520edde0d 238abfb43ac9f85d5711e9de2cf4c64424570736 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1740419321 +0100	commit: ajout center_post.yaml
+238abfb43ac9f85d5711e9de2cf4c64424570736 02bc9822a9cde12d86f404b8eaf92eab5bae6afd LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1740470121 +0100	commit: hero_select se lance en appuyant sur start à l'écran attract. Mais le choix de héro ne se fait pas : revoir sur Godot le MPFcarousel
+02bc9822a9cde12d86f404b8eaf92eab5bae6afd e50e438cf460ff7fffcc02764f9f78a3c1a15d1a LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1740499302 +0100	commit: Il faut appuyer 2 fois sur start pour lancer select_hero.
+e50e438cf460ff7fffcc02764f9f78a3c1a15d1a e50e438cf460ff7fffcc02764f9f78a3c1a15d1a LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1743775475 +0200	reset: moving to e50e438cf460ff7fffcc02764f9f78a3c1a15d1a
+e50e438cf460ff7fffcc02764f9f78a3c1a15d1a 4e152fdfddfb7a2e770204f2e6612f38f5206598 LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1797527775 +0100	commit: Sortie attract mode avec start OK
+4e152fdfddfb7a2e770204f2e6612f38f5206598 c21e4ca5dd20b446618d70e66d00fd16542658dc LAPTOP-0BH9NA8H\frank <frank.dutilh@gmail.com> 1797611491 +0100	commit: écran 1920x720

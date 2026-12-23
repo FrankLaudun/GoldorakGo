@@ -1,0 +1,33 @@
+{
+  "$id": "3",
+  "AutoRefresh": true,
+  "AutoRefreshRemotes": true,
+  "CommitTextLinks": null,
+  "DraftCommitMsg": "",
+  "IncomingSavedCount": 0,
+  "LastCheckedRemotes": "2026-12-23T07:24:52.5699857+01:00",
+  "LastUsedView": 1,
+  "LogBranchFilterIndex": 0,
+  "OutgoingSavedCount": 0,
+  "SidebarExpandedItems": [
+    "Branches"
+  ],
+  "SidebarWidth": 210.0,
+  "SubtreeLinks": [],
+  "NeedsLargeFilesPull": true,
+  "RemoteProjectLinks": [
+    {
+      "$id": "4",
+      "BaseUrl": "https://github.com",
+      "Identifier": "FrankLaudun/GoldorakGo",
+      "RemoteName": "origin",
+      "Type": 0,
+      "Username": "FrankLaudun",
+      "CloneUrl": null,
+      "ProjectUrl": null,
+      "AccountId": "",
+      "AvatarUrl": null,
+      "DisplayName": "origin: https://github.com"
+    }
+  ]
+}
