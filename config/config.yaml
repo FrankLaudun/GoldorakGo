@@ -42,9 +42,9 @@ flippers:
     hold_coil: c_flipper_right_hold
     activation_switch: s_flipper_right
 
-displays:
-  width: 1920
-  height: 720
+#displays:
+#  width: 1920
+#  height: 720
 
 
 machine:
@@ -56,14 +56,13 @@ game:
   add_player_switch_tag: add_player
 
 ball_devices:
-  bd_trough: # magasin de billes
+  bd_trough:
     ball_switches: s_trough1, s_trough2, s_trough3, s_trough4
     eject_coil: c_trough_eject
+    eject_targets: bd_plunger
     tags: trough, home, drain
-    jam_switch: s_trough4
-    eject_coil_jam_pulse: 15ms
-    debug: true
     eject_timeouts: 2s
+    debug: true
   bd_plunger: # lanceur
     ball_switches: s_plunger
     eject_coil: c_plunger_eject
