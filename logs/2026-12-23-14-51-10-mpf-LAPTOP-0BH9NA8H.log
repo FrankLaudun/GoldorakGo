@@ -1,0 +1,49 @@
+2026-12-23 14:51:10,238 : INFO : root : Loading config.
+2026-12-23 14:51:10,240 : INFO : root : Raw command line: -xt
+2026-12-23 14:51:10,245 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-23 14:51:10,246 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\b6d2fb9d50e6eea6fbffb1c7f395cb82.mpf_cache
+2026-12-23 14:51:10,617 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\6c62b32d80590ec1f3a69cada1d2e7cb.mpf_cache
+2026-12-23 14:51:10,618 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c34ae896c1c2511a0c304aa1cafc0a94.mpf_cache
+2026-12-23 14:51:10,619 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\6c62b32d80590ec1f3a69cada1d2e7cb.mpf_cache
+2026-12-23 14:51:10,621 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\1017fa373065ec9f1c1c77ab770d8559.mpf_cache
+2026-12-23 14:51:10,622 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\7dd4b4dae84c8653f89eb423d93f8be4.mpf_cache
+2026-12-23 14:51:10,623 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\0492333b0196c68ff85c52a1ee880c6f.mpf_cache
+2026-12-23 14:51:10,626 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\2134c52f8e5fe2859d466fe480d4a15f.mpf_cache
+2026-12-23 14:51:10,627 : INFO : Machine : Mission Pinball Framework Core Engine v0.81.0
+2026-12-23 14:51:10,627 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'echo_args': True, 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-12-23-14-51-10-mpf-LAPTOP-0BH9NA8H.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2026-12-23-14-51-10-mpf-LAPTOP-0BH9NA8H.log'}
+2026-12-23 14:51:10,627 : INFO : Machine : MPF path: C:\Users\frank\mpf081-env\Lib\site-packages\mpf
+2026-12-23 14:51:10,627 : INFO : Machine : Machine path: C:\Users\frank\Documents\GoldorakGo
+2026-12-23 14:51:10,627 : INFO : Machine : Platform: win32
+2026-12-23 14:51:10,629 : INFO : Machine : Python executable location: C:\Users\frank\mpf081-env\Scripts\python.exe
+2026-12-23 14:51:10,629 : INFO : Machine : Python version: 3.12.8 (64-bit)
+2026-12-23 14:51:10,631 : INFO : Machine : Initializing MPF...
+2026-12-23 14:51:11,310 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,398 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,398 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.81.0', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,398 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.81.0, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,399 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.8', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,616 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26300-SP0', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,617 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,617 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,617 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26300', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,617 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,617 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\frank\\Documents\\GoldorakGo\\logs\\2026-12-23-14-51-10-mpf-LAPTOP-0BH9NA8H.log', 'prev_value': None, 'change': True}
+2026-12-23 14:51:11,617 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-12-23 14:51:11,663 : ERROR : asyncio : Exception in callback EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...dictionary.")>) at C:\Users\frank\mpf081-env\Lib\site-packages\mpf\core\events.py:124
+handle: <Handle EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...dictionary.")>) at C:\Users\frank\mpf081-env\Lib\site-packages\mpf\core\events.py:124>
+Traceback (most recent call last):
+  File "C:\Users\frank\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\frank\mpf081-env\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\frank\mpf081-env\Lib\site-packages\mpf\core\device_manager.py", line 83, in _load_device_modules
+    self.create_devices(collection_name, config)
+  File "C:\Users\frank\mpf081-env\Lib\site-packages\mpf\core\device_manager.py", line 123, in create_devices
+    self.raise_config_error("Device {}:'{}' does not have a valid config. Expected a dictionary.".format(
+  File "C:\Users\frank\mpf081-env\Lib\site-packages\mpf\core\logging.py", line 178, in raise_config_error
+    raise ConfigFileError(msg, error_no, self.log.name if self.log else "", context, self._url_base) \
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in DeviceManager: Device lights:'l_fire' does not have a valid config. Expected a dictionary. Context: lights.l_fire Error Code: CFE-DeviceManager-3 (https://missionpinball.org/latest/logs)
+2026-12-23 14:51:11,669 : INFO : Machine : Shutting down...
+2026-12-23 14:51:11,669 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-12-23 14:51:12,678 : ERROR : Machine : MPF Initialization was interrupted or aborted before completing.
+2026-12-23 14:51:12,678 : INFO : root : MPF run loop ended.

@@ -148,3 +148,5 @@ lights:
     number: 0-0-71
   l_playfield4: # lumière playfield 4
     number: 0-0-72
+  l_fire: # lumière du bouton fire
+    number: 0-0-73

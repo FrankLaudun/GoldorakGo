@@ -1,50 +1,50 @@
 events:
   game_ended: 0
-  game_started: 104
+  game_started: 106
 missing_switches:
-  s_catapult: 104
-  s_catapult_spinner: 104
-  s_cave: 104
-  s_central_ramp_target: 104
-  s_central_target1: 104
-  s_central_target2: 104
-  s_central_target3: 104
-  s_central_target4: 104
-  s_down_bumper: 104
-  s_falling_target: 104
-  s_flipper_right: 2
-  s_hidden_target: 104
-  s_high_bumper: 104
-  s_left_bumper: 104
-  s_left_door: 104
-  s_left_high_target: 104
-  s_left_highline: 104
-  s_left_inlane: 104
-  s_left_outlane: 104
-  s_left_ramp1: 104
-  s_left_ramp2: 104
-  s_left_slingshot: 104
-  s_left_target1: 104
-  s_left_target2: 104
-  s_middle_target1: 104
-  s_middle_target2: 104
-  s_plunger: 104
-  s_plunger_lane: 104
-  s_right_door: 104
-  s_right_high_target: 104
-  s_right_highline: 104
-  s_right_inlane: 104
-  s_right_outlane: 104
-  s_right_ramp1: 104
-  s_right_ramp2: 104
-  s_right_slingshot: 104
-  s_right_target1: 104
-  s_right_target2: 104
-  s_start_button: 26
-  s_trough1: 104
-  s_trough2: 104
-  s_trough3: 104
-  s_trough4: 104
+  s_catapult: 106
+  s_catapult_spinner: 106
+  s_cave: 106
+  s_central_ramp_target: 106
+  s_central_target1: 106
+  s_central_target2: 106
+  s_central_target3: 106
+  s_central_target4: 106
+  s_down_bumper: 106
+  s_falling_target: 106
+  s_flipper_right: 4
+  s_hidden_target: 106
+  s_high_bumper: 106
+  s_left_bumper: 106
+  s_left_door: 106
+  s_left_high_target: 106
+  s_left_highline: 106
+  s_left_inlane: 106
+  s_left_outlane: 106
+  s_left_ramp1: 106
+  s_left_ramp2: 106
+  s_left_slingshot: 106
+  s_left_target1: 106
+  s_left_target2: 106
+  s_middle_target1: 106
+  s_middle_target2: 106
+  s_plunger: 106
+  s_plunger_lane: 106
+  s_right_door: 106
+  s_right_high_target: 106
+  s_right_highline: 106
+  s_right_inlane: 106
+  s_right_outlane: 106
+  s_right_ramp1: 106
+  s_right_ramp2: 106
+  s_right_slingshot: 106
+  s_right_target1: 106
+  s_right_target2: 106
+  s_start_button: 28
+  s_trough1: 106
+  s_trough2: 106
+  s_trough3: 106
+  s_trough4: 106
   start_button: 67
 player:
   score:
@@ -62,8 +62,8 @@ switches:
   s_central_target4: 0
   s_down_bumper: 0
   s_falling_target: 0
-  s_fire_button: 20
-  s_flipper_left: 171
+  s_fire_button: 22
+  s_flipper_left: 178
   s_flipper_right: 201
   s_hidden_target: 0
   s_high_bumper: 0

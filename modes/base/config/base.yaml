@@ -12,5 +12,5 @@ slide_player:
   mode_base_started: base_slide
 
 light_player:
-  mode_base_started:
+  init_phase_4:
     l_start: red

@@ -64,7 +64,7 @@ func _process(delta: float) -> void:
 	for message_raw in messages:
 		if message_raw.is_empty():
 			continue
-		#print("Received: %s", message_raw)
+		print("Received: %s", message_raw)
 		var message: Dictionary = parse(message_raw)
 		# Log any errors
 		if message.has("error"):

@@ -528,3 +528,10 @@ scale = Vector2(0.12641975, 0.12641975)
 texture = ExtResource("3_2axcw")
 script = ExtResource("3_vmc4c")
 width_inches = 0.2
+
+[node name="l_fire" type="Sprite2D" parent="lights" unique_id=246913692]
+position = Vector2(232, 941)
+scale = Vector2(0.12641975, 0.12641975)
+texture = ExtResource("3_2axcw")
+script = ExtResource("3_vmc4c")
+width_inches = 0.2
