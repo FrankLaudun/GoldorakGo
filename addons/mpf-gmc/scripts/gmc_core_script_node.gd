@@ -1,11 +1,3 @@
-# Wrapper class for GMC singletons that require references
-# to the MPF global autoload. This class accepts the global
-# as an argument so refs can be internalized.
-
-class_name GMCCoreScriptNode
-extends LoggingNode
-
-var mpf: MPFGMC
-
-func _init(mpf_gmc) -> void:
-    self.mpf = mpf_gmc
+version https://git-lfs.github.com/spec/v1
+oid sha256:fef9d222672ffb6df3e004413cf194401c437a3b4846cc8f2d8e64ca27242c9f
+size 285

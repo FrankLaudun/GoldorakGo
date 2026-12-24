@@ -1,20 +1,3 @@
-# Copyright 2021 Paradigm Tilt
-
-extends ServicePage
-
-@export var settingType: String = "standard"
-
-func _ready():
-	List = $MarginContainer/VBoxContainer
-	var SettingsItemScene = preload("res://addons/mpf-gmc/slides/service/Settings_Item.tscn")
-	var settings = MPF.game.settings.values().filter(
-		func (s): return s.type == settingType
-	)
-	settings.sort_custom(self.sort_settings)
-	for setting in settings:
-		var item = SettingsItemScene.instantiate()
-		item.populate(setting)
-		self.add_setting(item)
-
-func sort_settings(a: Dictionary, b: Dictionary) -> bool:
-	return a.priority < b.priority
+version https://git-lfs.github.com/spec/v1
+oid sha256:ec50d4a759a28de87e340b73051cad2ea9d3439e2dc57926ea879ff6aeda40a4
+size 593
