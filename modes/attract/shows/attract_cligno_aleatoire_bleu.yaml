@@ -1,0 +1,7 @@
+#show_version=6
+
+- duration: 200ms
+  events:
+    - tirage_start
+    - tirage_flipper_gauche
+    - tirage_flipper_droit

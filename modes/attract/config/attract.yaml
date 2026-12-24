@@ -19,10 +19,56 @@ mode_settings:
 slide_player:
   mode_attract_started: attract
 
+#show_player:
+#  mode_attract_started:
+#    attract_clignotement:
+#      loops: 1
+
 show_player:
   mode_attract_started:
-    attract_clignotement:
-      loops: 1
+    attract_cligno_aleatoire_bleu:
+      loops: -1
+
+random_event_player:
+  tirage_start:
+    scope: machine
+    force_all: false
+    force_different: false
+    events:
+      - start_bleu
+      - start_eteint
+
+  tirage_flipper_gauche:
+    scope: machine
+    force_all: false
+    force_different: false
+    events:
+      - gauche_bleu
+      - gauche_eteint
+
+  tirage_flipper_droit:
+    scope: machine
+    force_all: false
+    force_different: false
+    events:
+      - droit_bleu
+      - droit_eteint
+
+light_player:
+  start_bleu:
+    l_start: blue
+  start_eteint:
+    l_start: off
+
+  gauche_bleu:
+    l_left_flipper: blue
+  gauche_eteint:
+    l_left_flipper: off
+
+  droit_bleu:
+    l_right_flipper: blue
+  droit_eteint:
+    l_right_flipper: off
 
 timers:
   attract_carousel_timer:
