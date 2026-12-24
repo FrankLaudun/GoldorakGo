@@ -1,0 +1,12 @@
+2026-12-24 14:19:02,155 : INFO : root : Loading config.
+2026-12-24 14:19:02,156 : INFO : root : Raw command line: -xta
+2026-12-24 14:19:02,211 : INFO : ConfigProcessor : Config spec file cache created: C:\Users\frank\AppData\Local\Temp\config_spec.mpf_cache
+2026-12-24 14:19:02,212 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-24 14:19:02,212 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\mpf081-env\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-12-24 14:19:02,225 : INFO : ConfigProcessor : Loading config: C:\Users\frank\mpf081-env\Lib\site-packages\mpf\mpfconfig.yaml
+2026-12-24 14:19:02,225 : INFO : ConfigProcessor : Loading config from file C:\Users\frank\Documents\GoldorakGo\config\config.yaml.
+2026-12-24 14:19:02,228 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config.yaml
+2026-12-24 14:19:02,229 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_ball_devices.yaml
+2026-12-24 14:19:02,232 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_switches.yaml
+2026-12-24 14:19:02,235 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_coils.yaml
+2026-12-24 14:19:02,237 : INFO : ConfigProcessor : Loading config: C:\Users\frank\Documents\GoldorakGo\config\config_lights.yaml

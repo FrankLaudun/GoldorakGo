@@ -30,45 +30,599 @@ show_player:
       loops: -1
 
 random_event_player:
+  tirage_plunger:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [plunger_bleu, plunger_eteint]
+
   tirage_start:
     scope: machine
     force_all: false
     force_different: false
-    events:
-      - start_bleu
-      - start_eteint
+    events: [start_bleu, start_eteint]
 
   tirage_flipper_gauche:
     scope: machine
     force_all: false
     force_different: false
-    events:
-      - gauche_bleu
-      - gauche_eteint
+    events: [gauche_bleu, gauche_eteint]
 
   tirage_flipper_droit:
     scope: machine
     force_all: false
     force_different: false
-    events:
-      - droit_bleu
-      - droit_eteint
+    events: [droit_bleu, droit_eteint]
+
+  tirage_plunger_lane:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [plunger_lane_bleu, plunger_lane_eteint]
+
+  tirage_left_outline:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_outline_bleu, left_outline_eteint]
+
+  tirage_left_inlane:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_inlane_bleu, left_inlane_eteint]
+
+  tirage_left_guide1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_guide1_bleu, left_guide1_eteint]
+
+  tirage_left_guide2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_guide2_bleu, left_guide2_eteint]
+
+  tirage_left_slingshot1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_slingshot1_bleu, left_slingshot1_eteint]
+
+  tirage_left_slingshot2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_slingshot2_bleu, left_slingshot2_eteint]
+
+  tirage_right_outline:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_outline_bleu, right_outline_eteint]
+
+  tirage_right_inline:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_inline_bleu, right_inline_eteint]
+
+  tirage_right_guide1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_guide1_bleu, right_guide1_eteint]
+
+  tirage_right_guide2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_guide2_bleu, right_guide2_eteint]
+
+  tirage_right_slingshot1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_slingshot1_bleu, right_slingshot1_eteint]
+
+  tirage_right_slingshot2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_slingshot2_bleu, right_slingshot2_eteint]
+
+  tirage_catapult:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [catapult_bleu, catapult_eteint]
+
+  tirage_shoot_again:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [shoot_again_bleu, shoot_again_eteint]
+
+  tirage_final_battle:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [final_battle_bleu, final_battle_eteint]
+
+  tirage_left_target1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_target1_bleu, left_target1_eteint]
+
+  tirage_left_target2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_target2_bleu, left_target2_eteint]
+
+  tirage_right_target1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_target1_bleu, right_target1_eteint]
+
+  tirage_right_target2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_target2_bleu, right_target2_eteint]
+
+  tirage_hidden_target:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [hidden_target_bleu, hidden_target_eteint]
+
+  tirage_left_corn1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_corn1_bleu, left_corn1_eteint]
+
+  tirage_left_corn2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_corn2_bleu, left_corn2_eteint]
+
+  tirage_left_corn3:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_corn3_bleu, left_corn3_eteint]
+
+  tirage_right_corn1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_corn1_bleu, right_corn1_eteint]
+
+  tirage_right_corn2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_corn2_bleu, right_corn2_eteint]
+
+  tirage_right_corn3:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_corn3_bleu, right_corn3_eteint]
+
+  tirage_top_corn1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [top_corn1_bleu, top_corn1_eteint]
+
+  tirage_top_corn2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [top_corn2_bleu, top_corn2_eteint]
+
+  tirage_left_eye:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_eye_bleu, left_eye_eteint]
+
+  tirage_right_eye:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_eye_bleu, right_eye_eteint]
+
+  tirage_vega_saucers:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [vega_saucers_bleu, vega_saucers_eteint]
+
+  tirage_right_mouth:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_mouth_bleu, right_mouth_eteint]
+
+  tirage_mission1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [mission1_bleu, mission1_eteint]
+
+  tirage_mission2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [mission2_bleu, mission2_eteint]
+
+  tirage_mission3:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [mission3_bleu, mission3_eteint]
+
+  tirage_mission4:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [mission4_bleu, mission4_eteint]
+
+  tirage_mission5:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [mission5_bleu, mission5_eteint]
+
+  tirage_mission6:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [mission6_bleu, mission6_eteint]
+
+  tirage_falling_target:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [falling_target_bleu, falling_target_eteint]
+
+  tirage_middle_target1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [middle_target1_bleu, middle_target1_eteint]
+
+  tirage_middle_target2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [middle_target2_bleu, middle_target2_eteint]
+
+  tirage_left_high_target:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_high_target_bleu, left_high_target_eteint]
+
+  tirage_right_high_target:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_high_target_bleu, right_high_target_eteint]
+
+  tirage_right_orbit1a:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_orbit1a_bleu, right_orbit1a_eteint]
+
+  tirage_right_orbit1b:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_orbit1b_bleu, right_orbit1b_eteint]
+
+  tirage_right_ramp1a:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_ramp1a_bleu, right_ramp1a_eteint]
+
+  tirage_right_ramp1b:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_ramp1b_bleu, right_ramp1b_eteint]
+
+  tirage_cavea:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [cavea_bleu, cavea_eteint]
+
+  tirage_caveb:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [caveb_bleu, caveb_eteint]
+
+  tirage_central_ramp:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [central_ramp_bleu, central_ramp_eteint]
+
+  tirage_left_ramp1a:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_ramp1a_bleu, left_ramp1a_eteint]
+
+  tirage_left_ramp1b:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_ramp1b_bleu, left_ramp1b_eteint]
+
+  tirage_left_ramp2a:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_ramp2a_bleu, left_ramp2a_eteint]
+
+  tirage_left_ramp2b:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_ramp2b_bleu, left_ramp2b_eteint]
+
+  tirage_left_orbit1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_orbit1_bleu, left_orbit1_eteint]
+
+  tirage_left_orbit2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_orbit2_bleu, left_orbit2_eteint]
+
+  tirage_left_highline:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_highline_bleu, left_highline_eteint]
+
+  tirage_right_highline:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_highline_bleu, right_highline_eteint]
+
+  tirage_right_post1a:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_post1a_bleu, right_post1a_eteint]
+
+  tirage_right_post1b:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_post1b_bleu, right_post1b_eteint]
+
+  tirage_right_post1c:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_post1c_bleu, right_post1c_eteint]
+
+  tirage_left_bumper:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [left_bumper_bleu, left_bumper_eteint]
+
+  tirage_right_bumper:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [right_bumper_bleu, right_bumper_eteint]
+
+  tirage_dawn_bumper:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [dawn_bumper_bleu, dawn_bumper_eteint]
+
+  tirage_playfield1:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [playfield1_bleu, playfield1_eteint]
+
+  tirage_playfield2:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [playfield2_bleu, playfield2_eteint]
+
+  tirage_playfield3:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [playfield3_bleu, playfield3_eteint]
+
+  tirage_playfield4:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [playfield4_bleu, playfield4_eteint]
+
+  tirage_fire:
+    scope: machine
+    force_all: false
+    force_different: false
+    events: [fire_bleu, fire_eteint]
 
 light_player:
-  start_bleu:
-    l_start: blue
-  start_eteint:
-    l_start: off
-
-  gauche_bleu:
-    l_left_flipper: blue
-  gauche_eteint:
-    l_left_flipper: off
-
-  droit_bleu:
-    l_right_flipper: blue
-  droit_eteint:
-    l_right_flipper: off
+  plunger_bleu: {l_plunger: blue}
+  plunger_eteint: {l_plunger: off}
+  start_bleu: {l_start: blue}
+  start_eteint: {l_start: off}
+  gauche_bleu: {l_left_flipper: blue}
+  gauche_eteint: {l_left_flipper: off}
+  droit_bleu: {l_right_flipper: blue}
+  droit_eteint: {l_right_flipper: off}
+  plunger_lane_bleu: {l_plunger_lane: blue}
+  plunger_lane_eteint: {l_plunger_lane: off}
+  left_outline_bleu: {l_left_outline: blue}
+  left_outline_eteint: {l_left_outline: off}
+  left_inlane_bleu: {l_left_inlane: blue}
+  left_inlane_eteint: {l_left_inlane: off}
+  left_guide1_bleu: {l_left_guide1: blue}
+  left_guide1_eteint: {l_left_guide1: off}
+  left_guide2_bleu: {l_left_guide2: blue}
+  left_guide2_eteint: {l_left_guide2: off}
+  left_slingshot1_bleu: {l_left_slingshot1: blue}
+  left_slingshot1_eteint: {l_left_slingshot1: off}
+  left_slingshot2_bleu: {l_left_slingshot2: blue}
+  left_slingshot2_eteint: {l_left_slingshot2: off}
+  right_outline_bleu: {l_right_outline: blue}
+  right_outline_eteint: {l_right_outline: off}
+  right_inline_bleu: {l_right_inline: blue}
+  right_inline_eteint: {l_right_inline: off}
+  right_guide1_bleu: {l_right_guide1: blue}
+  right_guide1_eteint: {l_right_guide1: off}
+  right_guide2_bleu: {l_right_guide2: blue}
+  right_guide2_eteint: {l_right_guide2: off}
+  right_slingshot1_bleu: {l_right_slingshot1: blue}
+  right_slingshot1_eteint: {l_right_slingshot1: off}
+  right_slingshot2_bleu: {l_right_slingshot2: blue}
+  right_slingshot2_eteint: {l_right_slingshot2: off}
+  catapult_bleu: {l_catapult: blue}
+  catapult_eteint: {l_catapult: off}
+  shoot_again_bleu: {l_shoot_again: blue}
+  shoot_again_eteint: {l_shoot_again: off}
+  final_battle_bleu: {l_final_battle: blue}
+  final_battle_eteint: {l_final_battle: off}
+  left_target1_bleu: {l_left_target1: blue}
+  left_target1_eteint: {l_left_target1: off}
+  left_target2_bleu: {l_left_target2: blue}
+  left_target2_eteint: {l_left_target2: off}
+  right_target1_bleu: {l_right_target1: blue}
+  right_target1_eteint: {l_right_target1: off}
+  right_target2_bleu: {l_right_target2: blue}
+  right_target2_eteint: {l_right_target2: off}
+  hidden_target_bleu: {l_hidden_target: blue}
+  hidden_target_eteint: {l_hidden_target: off}
+  left_corn1_bleu: {l_left_corn1: blue}
+  left_corn1_eteint: {l_left_corn1: off}
+  left_corn2_bleu: {l_left_corn2: blue}
+  left_corn2_eteint: {l_left_corn2: off}
+  left_corn3_bleu: {l_left_corn3: blue}
+  left_corn3_eteint: {l_left_corn3: off}
+  right_corn1_bleu: {l_right_corn1: blue}
+  right_corn1_eteint: {l_right_corn1: off}
+  right_corn2_bleu: {l_right_corn2: blue}
+  right_corn2_eteint: {l_right_corn2: off}
+  right_corn3_bleu: {l_right_corn3: blue}
+  right_corn3_eteint: {l_right_corn3: off}
+  top_corn1_bleu: {l_top_corn1: blue}
+  top_corn1_eteint: {l_top_corn1: off}
+  top_corn2_bleu: {l_top_corn2: blue}
+  top_corn2_eteint: {l_top_corn2: off}
+  left_eye_bleu: {l_left_eye: blue}
+  left_eye_eteint: {l_left_eye: off}
+  right_eye_bleu: {l_right_eye: blue}
+  right_eye_eteint: {l_right_eye: off}
+  vega_saucers_bleu: {l_vega_saucers: blue}
+  vega_saucers_eteint: {l_vega_saucers: off}
+  right_mouth_bleu: {l_right_mouth: blue}
+  right_mouth_eteint: {l_right_mouth: off}
+  mission1_bleu: {l_mission1: blue}
+  mission1_eteint: {l_mission1: off}
+  mission2_bleu: {l_mission2: blue}
+  mission2_eteint: {l_mission2: off}
+  mission3_bleu: {l_mission3: blue}
+  mission3_eteint: {l_mission3: off}
+  mission4_bleu: {l_mission4: blue}
+  mission4_eteint: {l_mission4: off}
+  mission5_bleu: {l_mission5: blue}
+  mission5_eteint: {l_mission5: off}
+  mission6_bleu: {l_mission6: blue}
+  mission6_eteint: {l_mission6: off}
+  falling_target_bleu: {l_falling_target: blue}
+  falling_target_eteint: {l_falling_target: off}
+  middle_target1_bleu: {l_middle_target1: blue}
+  middle_target1_eteint: {l_middle_target1: off}
+  middle_target2_bleu: {l_middle_target2: blue}
+  middle_target2_eteint: {l_middle_target2: off}
+  left_high_target_bleu: {l_left_high_target: blue}
+  left_high_target_eteint: {l_left_high_target: off}
+  right_high_target_bleu: {l_right_high_target: blue}
+  right_high_target_eteint: {l_right_high_target: off}
+  right_orbit1a_bleu: {l_right_orbit1a: blue}
+  right_orbit1a_eteint: {l_right_orbit1a: off}
+  right_orbit1b_bleu: {l_right_orbit1b: blue}
+  right_orbit1b_eteint: {l_right_orbit1b: off}
+  right_ramp1a_bleu: {l_right_ramp1a: blue}
+  right_ramp1a_eteint: {l_right_ramp1a: off}
+  right_ramp1b_bleu: {l_right_ramp1b: blue}
+  right_ramp1b_eteint: {l_right_ramp1b: off}
+  cavea_bleu: {l_cavea: blue}
+  cavea_eteint: {l_cavea: off}
+  caveb_bleu: {l_caveb: blue}
+  caveb_eteint: {l_caveb: off}
+  central_ramp_bleu: {l_central_ramp: blue}
+  central_ramp_eteint: {l_central_ramp: off}
+  left_ramp1a_bleu: {l_left_ramp1a: blue}
+  left_ramp1a_eteint: {l_left_ramp1a: off}
+  left_ramp1b_bleu: {l_left_ramp1b: blue}
+  left_ramp1b_eteint: {l_left_ramp1b: off}
+  left_ramp2a_bleu: {l_left_ramp2a: blue}
+  left_ramp2a_eteint: {l_left_ramp2a: off}
+  left_ramp2b_bleu: {l_left_ramp2b: blue}
+  left_ramp2b_eteint: {l_left_ramp2b: off}
+  left_orbit1_bleu: {l_left_orbit1: blue}
+  left_orbit1_eteint: {l_left_orbit1: off}
+  left_orbit2_bleu: {l_left_orbit2: blue}
+  left_orbit2_eteint: {l_left_orbit2: off}
+  left_highline_bleu: {l_left_highline: blue}
+  left_highline_eteint: {l_left_highline: off}
+  right_highline_bleu: {l_right_highline: blue}
+  right_highline_eteint: {l_right_highline: off}
+  right_post1a_bleu: {l_right_post1a: blue}
+  right_post1a_eteint: {l_right_post1a: off}
+  right_post1b_bleu: {l_right_post1b: blue}
+  right_post1b_eteint: {l_right_post1b: off}
+  right_post1c_bleu: {l_right_post1c: blue}
+  right_post1c_eteint: {l_right_post1c: off}
+  left_bumper_bleu: {l_left_bumper: blue}
+  left_bumper_eteint: {l_left_bumper: off}
+  right_bumper_bleu: {l_right_bumper: blue}
+  right_bumper_eteint: {l_right_bumper: off}
+  dawn_bumper_bleu: {l_dawn_bumper: blue}
+  dawn_bumper_eteint: {l_dawn_bumper: off}
+  playfield1_bleu: {l_playfield1: blue}
+  playfield1_eteint: {l_playfield1: off}
+  playfield2_bleu: {l_playfield2: blue}
+  playfield2_eteint: {l_playfield2: off}
+  playfield3_bleu: {l_playfield3: blue}
+  playfield3_eteint: {l_playfield3: off}
+  playfield4_bleu: {l_playfield4: blue}
+  playfield4_eteint: {l_playfield4: off}
+  fire_bleu: {l_fire: blue}
+  fire_eteint: {l_fire: off}
 
 timers:
   attract_carousel_timer:
