@@ -1,0 +1,33 @@
+#show_version=6
+
+- duration: 250ms
+  lights:
+    "*": red
+
+- duration: 250ms
+  lights:
+    "*": off
+
+- duration: 250ms
+  lights:
+    "*": red
+
+- duration: 250ms
+  lights:
+    "*": off
+
+- duration: 250ms
+  lights:
+    "*": red
+
+- duration: 250ms
+  lights:
+    "*": off
+
+- duration: 250ms
+  lights:
+    "*": red
+
+- duration: 250ms
+  lights:
+    "*": off

@@ -19,6 +19,11 @@ mode_settings:
 slide_player:
   mode_attract_started: attract
 
+show_player:
+  mode_attract_started:
+    attract_clignotement:
+      loops: 1
+
 timers:
   attract_carousel_timer:
     end_value: 1

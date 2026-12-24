@@ -17,7 +17,7 @@ signal update_machine_var(name, value)
 signal update_modes(payload)
 
 # The port we will listen on
-var port := 5052
+var port := 5051
 # The polling frequency to poll the server for data
 var poll_fps: int = 120
 # The current status of the server
@@ -119,7 +119,7 @@ func listen() -> void:
 
 	var st = _client.get_status()
 	if st == StreamPeerTCP.STATUS_NONE:
-		var e = _client.connect_to_host("localhost", port)
+		var e = _client.connect_to_host("127.0.0.1", port)
 		if e != OK:
 			_client.disconnect_from_host()
 			return

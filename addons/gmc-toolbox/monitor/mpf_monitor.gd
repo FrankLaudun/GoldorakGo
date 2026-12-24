@@ -35,6 +35,7 @@ func _enter_tree() -> void:
 	# Ignore the project settings, use the playfield scene
 	# as the basis for the window size
 	var window = get_window()
+	self.ratio = 488.0 / 969.0
 	var resize = scene.size
 	if scene.monitor_size != Vector2(0,0):
 		resize = scene.monitor_size

@@ -1,9 +1,0 @@
-#show_version=6
-
-- duration: 2s
-  lights:
-    l_start: red
-
-- duration: 1ms
-  lights:
-    l_start: off
