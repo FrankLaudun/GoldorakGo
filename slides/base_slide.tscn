@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://bgma7ugorkiq2"]
 
-[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_5ug7k"]
+[ext_resource type="Script" uid="uid://1pwid2pxuyj0" path="res://slides/base_slide.gd" id="1_5ug7k"]
 [ext_resource type="Texture2D" uid="uid://colnv6rr4svow" path="res://slides/basebackground.png" id="2_032mj"]
 [ext_resource type="FontFile" uid="uid://df8l81qo7spv4" path="res://fonts/Staccato 555 BT.ttf" id="3_b374q"]
-[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="3_wys34"]
 
 [node name="BaseSlide" type="Control" unique_id=594646508]
 layout_mode = 3
@@ -16,26 +15,173 @@ script = ExtResource("1_5ug7k")
 position = Vector2(802.5, 245)
 texture = ExtResource("2_032mj")
 
-[node name="MPFVariable" type="Label" parent="." unique_id=669344740]
+[node name="PlayerSlots" type="Control" parent="." unique_id=200000001]
 layout_mode = 1
-anchors_preset = 14
-anchor_top = 0.5
+anchors_preset = 15
 anchor_right = 1.0
-anchor_bottom = 0.5
-offset_left = -0.000213623
-offset_top = -11.5
-offset_right = -0.000244141
-offset_bottom = 11.5
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Player1" type="Control" parent="PlayerSlots" unique_id=200000011]
+anchors_preset = 0
+offset_left = 212.5
+offset_top = 8.0
+offset_right = 717.5
+offset_bottom = 237.0
+
+[node name="Title" type="Label" parent="PlayerSlots/Player1" unique_id=200000012]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 0.0
+offset_right = 374.0
+offset_bottom = 72.0
 theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.937255, 0.941176, 0, 1)
-theme_override_constants/shadow_offset_x = 15
-theme_override_constants/shadow_offset_y = 15
-theme_override_constants/outline_size = 10
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("3_b374q")
-theme_override_font_sizes/font_size = 200
-text = "1,000,000,000"
+theme_override_font_sizes/font_size = 60
+text = "JOUEUR 1"
 horizontal_alignment = 1
-script = ExtResource("3_wys34")
+
+[node name="Score" type="Label" parent="PlayerSlots/Player1" unique_id=200000013]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 81.0
+offset_right = 505.0
+offset_bottom = 229.0
+theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 8
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_b374q")
+theme_override_font_sizes/font_size = 125
+text = "0.000.000"
+horizontal_alignment = 1
+
+[node name="Player2" type="Control" parent="PlayerSlots" unique_id=200000021]
+anchors_preset = 0
+offset_left = 887.5
+offset_top = 8.0
+offset_right = 1392.5
+offset_bottom = 237.0
+
+[node name="Title" type="Label" parent="PlayerSlots/Player2" unique_id=200000022]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 0.0
+offset_right = 374.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_b374q")
+theme_override_font_sizes/font_size = 60
+text = "JOUEUR 2"
+horizontal_alignment = 1
+
+[node name="Score" type="Label" parent="PlayerSlots/Player2" unique_id=200000023]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 81.0
+offset_right = 505.0
+offset_bottom = 229.0
+theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 8
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_b374q")
+theme_override_font_sizes/font_size = 125
+text = "0.000.000"
+horizontal_alignment = 1
+
+[node name="Player3" type="Control" parent="PlayerSlots" unique_id=200000031]
+anchors_preset = 0
+offset_left = 212.5
+offset_top = 253.0
+offset_right = 717.5
+offset_bottom = 482.0
+
+[node name="Title" type="Label" parent="PlayerSlots/Player3" unique_id=200000032]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 0.0
+offset_right = 374.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_b374q")
+theme_override_font_sizes/font_size = 60
+text = "JOUEUR 3"
+horizontal_alignment = 1
+
+[node name="Score" type="Label" parent="PlayerSlots/Player3" unique_id=200000033]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 81.0
+offset_right = 505.0
+offset_bottom = 229.0
+theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 8
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_b374q")
+theme_override_font_sizes/font_size = 125
+text = "0.000.000"
+horizontal_alignment = 1
+
+[node name="Player4" type="Control" parent="PlayerSlots" unique_id=200000041]
+anchors_preset = 0
+offset_left = 887.5
+offset_top = 253.0
+offset_right = 1392.5
+offset_bottom = 482.0
+
+[node name="Title" type="Label" parent="PlayerSlots/Player4" unique_id=200000042]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 0.0
+offset_right = 374.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_b374q")
+theme_override_font_sizes/font_size = 60
+text = "JOUEUR 4"
+horizontal_alignment = 1
+
+[node name="Score" type="Label" parent="PlayerSlots/Player4" unique_id=200000043]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 81.0
+offset_right = 505.0
+offset_bottom = 229.0
+theme_override_colors/font_color = Color(0.937255, 0.941176, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 8
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_b374q")
+theme_override_font_sizes/font_size = 125
+text = "0.000.000"
+horizontal_alignment = 1
