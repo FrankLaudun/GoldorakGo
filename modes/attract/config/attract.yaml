@@ -19,15 +19,48 @@ mode_settings:
 slide_player:
   mode_attract_started: attract
 
-#show_player:
-#  mode_attract_started:
-#    attract_clignotement:
-#      loops: 1
-
 show_player:
   mode_attract_started:
     attract_cligno_aleatoire_bleu:
+      action: play
       loops: -1
+      events_when_played: attract_blue_played
+      events_when_stopped: attract_blue_stopped
+
+  timer_attract_blue_phase_complete:
+    attract_cligno_aleatoire_bleu:
+      action: stop
+
+  attract_blue_stopped:
+    attract_cligno_rouge{machine.attract_sequence_active == 1 and not mode.attract.stopping}:
+      action: play
+      loops: -1
+      events_when_played: attract_red_played
+      events_when_stopped: attract_red_stopped
+
+  timer_attract_red_phase_complete:
+    attract_cligno_rouge:
+      action: stop
+    
+
+  attract_red_stopped:
+    attract_cligno_aleatoire_bleu{machine.attract_sequence_active == 1 and not mode.attract.stopping}:
+      action: play
+      loops: -1
+      events_when_played: attract_blue_played
+      events_when_stopped: attract_blue_stopped
+
+  mode_attract_will_stop:
+    attract_cligno_aleatoire_bleu:
+      action: stop
+    attract_cligno_rouge:
+      action: stop
+
+  mode_attract_stopping:
+    attract_cligno_aleatoire_bleu:
+      action: stop
+    attract_cligno_rouge:
+      action: stop
 
 random_event_player:
   tirage_plunger:
@@ -636,6 +669,45 @@ timers:
         action: stop
       - event: flipper_cradle_release
         action: restart
+
+  attract_blue_phase:
+    start_value: 0
+    end_value: 1
+    direction: up
+    tick_interval: 1.5s
+    start_running: false
+    control_events:
+      - event: attract_blue_played
+        action: restart
+      - event: mode_attract_will_stop
+        action: stop
+      - event: mode_attract_stopping
+        action: stop
+
+  attract_red_phase:
+    start_value: 0
+    end_value: 1
+    direction: up
+    tick_interval: 1.5s
+    start_running: false
+    control_events:
+      - event: attract_red_played
+        action: restart
+      - event: mode_attract_will_stop
+        action: stop
+      - event: mode_attract_stopping
+        action: stop
+
+variable_player:
+  mode_attract_started:
+    attract_sequence_active:
+      int: 1
+      action: set_machine
+
+  mode_attract_will_stop:
+    attract_sequence_active:
+      int: 0
+      action: set_machine
 
 #sound_player:
 #  mode_attract_started:

@@ -1,52 +1,52 @@
 events:
   game_ended: 0
-  game_started: 109
+  game_started: 111
 missing_switches:
-  s_catapult: 109
-  s_catapult_spinner: 109
-  s_cave: 109
-  s_central_ramp_target: 109
-  s_central_target1: 109
-  s_central_target2: 109
-  s_central_target3: 109
-  s_central_target4: 109
-  s_down_bumper: 109
-  s_falling_target: 109
+  s_catapult: 111
+  s_catapult_spinner: 111
+  s_cave: 111
+  s_central_ramp_target: 111
+  s_central_target1: 111
+  s_central_target2: 111
+  s_central_target3: 111
+  s_central_target4: 111
+  s_down_bumper: 111
+  s_falling_target: 111
   s_fire_button: 1
-  s_flipper_left: 1
-  s_flipper_right: 7
-  s_hidden_target: 109
-  s_high_bumper: 109
-  s_left_bumper: 109
-  s_left_door: 109
-  s_left_high_target: 109
-  s_left_highline: 109
-  s_left_inlane: 109
-  s_left_outlane: 109
-  s_left_ramp1: 109
-  s_left_ramp2: 109
-  s_left_slingshot: 109
-  s_left_target1: 109
-  s_left_target2: 109
-  s_middle_target1: 109
-  s_middle_target2: 109
-  s_plunger: 109
-  s_plunger_lane: 109
-  s_right_door: 109
-  s_right_high_target: 109
-  s_right_highline: 109
-  s_right_inlane: 109
-  s_right_outlane: 109
-  s_right_ramp1: 109
-  s_right_ramp2: 109
-  s_right_slingshot: 109
-  s_right_target1: 109
-  s_right_target2: 109
-  s_start_button: 31
-  s_trough1: 109
-  s_trough2: 109
-  s_trough3: 109
-  s_trough4: 109
+  s_flipper_left: 3
+  s_flipper_right: 1
+  s_hidden_target: 111
+  s_high_bumper: 111
+  s_left_bumper: 111
+  s_left_door: 111
+  s_left_high_target: 111
+  s_left_highline: 111
+  s_left_inlane: 111
+  s_left_outlane: 111
+  s_left_ramp1: 111
+  s_left_ramp2: 111
+  s_left_slingshot: 111
+  s_left_target1: 111
+  s_left_target2: 111
+  s_middle_target1: 111
+  s_middle_target2: 111
+  s_plunger: 111
+  s_plunger_lane: 111
+  s_right_door: 111
+  s_right_high_target: 111
+  s_right_highline: 111
+  s_right_inlane: 111
+  s_right_outlane: 111
+  s_right_ramp1: 111
+  s_right_ramp2: 111
+  s_right_slingshot: 111
+  s_right_target1: 111
+  s_right_target2: 111
+  s_start_button: 33
+  s_trough1: 111
+  s_trough2: 111
+  s_trough3: 111
+  s_trough4: 111
   start_button: 67
 player:
   score:
@@ -64,9 +64,9 @@ switches:
   s_central_target4: 0
   s_down_bumper: 0
   s_falling_target: 0
-  s_fire_button: 24
+  s_fire_button: 25
   s_flipper_left: 186
-  s_flipper_right: 201
+  s_flipper_right: 205
   s_hidden_target: 0
   s_high_bumper: 0
   s_left_bumper: 0
