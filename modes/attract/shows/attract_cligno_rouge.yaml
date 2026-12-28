@@ -1,33 +1,78 @@
 #show_version=6
 
-- duration: 250ms
-  lights:
-    "*": red
-
-- duration: 250ms
-  lights:
-    "*": off
-
-- duration: 250ms
-  lights:
-    "*": red
-
-- duration: 250ms
-  lights:
-    "*": off
-
-- duration: 250ms
-  lights:
-    "*": red
-
-- duration: 250ms
-  lights:
-    "*": off
-
-- duration: 250ms
-  lights:
-    "*": red
-
-- duration: 250ms
-  lights:
-    "*": off
+- duration: 200ms
+  events:
+    - tirage_plunger_rouge
+    - tirage_start_rouge
+    - tirage_flipper_gauche_rouge
+    - tirage_flipper_droit_rouge
+    - tirage_plunger_lane_rouge
+    - tirage_left_outline_rouge
+    - tirage_left_inlane_rouge
+    - tirage_left_guide1_rouge
+    - tirage_left_guide2_rouge
+    - tirage_left_slingshot1_rouge
+    - tirage_left_slingshot2_rouge
+    - tirage_right_outline_rouge
+    - tirage_right_inline_rouge
+    - tirage_right_guide1_rouge
+    - tirage_right_guide2_rouge
+    - tirage_right_slingshot1_rouge
+    - tirage_right_slingshot2_rouge
+    - tirage_catapult_rouge
+    - tirage_shoot_again_rouge
+    - tirage_final_battle_rouge
+    - tirage_left_target1_rouge
+    - tirage_left_target2_rouge
+    - tirage_right_target1_rouge
+    - tirage_right_target2_rouge
+    - tirage_hidden_target_rouge
+    - tirage_left_corn1_rouge
+    - tirage_left_corn2_rouge
+    - tirage_left_corn3_rouge
+    - tirage_right_corn1_rouge
+    - tirage_right_corn2_rouge
+    - tirage_right_corn3_rouge
+    - tirage_top_corn1_rouge
+    - tirage_top_corn2_rouge
+    - tirage_left_eye_rouge
+    - tirage_right_eye_rouge
+    - tirage_vega_saucers_rouge
+    - tirage_right_mouth_rouge
+    - tirage_mission1_rouge
+    - tirage_mission2_rouge
+    - tirage_mission3_rouge
+    - tirage_mission4_rouge
+    - tirage_mission5_rouge
+    - tirage_mission6_rouge
+    - tirage_falling_target_rouge
+    - tirage_middle_target1_rouge
+    - tirage_middle_target2_rouge
+    - tirage_left_high_target_rouge
+    - tirage_right_high_target_rouge
+    - tirage_right_orbit1a_rouge
+    - tirage_right_orbit1b_rouge
+    - tirage_right_ramp1a_rouge
+    - tirage_right_ramp1b_rouge
+    - tirage_cavea_rouge
+    - tirage_caveb_rouge
+    - tirage_central_ramp_rouge
+    - tirage_left_ramp1a_rouge
+    - tirage_left_ramp1b_rouge
+    - tirage_left_ramp2a_rouge
+    - tirage_left_ramp2b_rouge
+    - tirage_left_orbit1_rouge
+    - tirage_left_orbit2_rouge
+    - tirage_left_highline_rouge
+    - tirage_right_highline_rouge
+    - tirage_right_post1a_rouge
+    - tirage_right_post1b_rouge
+    - tirage_right_post1c_rouge
+    - tirage_left_bumper_rouge
+    - tirage_right_bumper_rouge
+    - tirage_dawn_bumper_rouge
+    - tirage_playfield1_rouge
+    - tirage_playfield2_rouge
+    - tirage_playfield3_rouge
+    - tirage_playfield4_rouge
+    - tirage_fire_rouge
