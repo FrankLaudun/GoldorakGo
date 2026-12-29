@@ -63,11 +63,6 @@ ball_devices:
     tags: trough, home, drain
     eject_timeouts: 2s
     debug: true
-  bd_plunger: # lanceur
-    ball_switches: s_plunger
-    eject_coil: c_plunger_eject
-    mechanical_eject: true
-    eject_timeouts: 5s
   bd_catapult:
     ball_switches: s_catapult
     eject_coil: c_catapult
@@ -83,3 +78,6 @@ virtual_platform_start_active_switches:
   - s_trough2
   - s_trough3
   - s_trough4
+
+custom_code:
+  - goldorak_virtual_trough.GoldorakVirtualTrough

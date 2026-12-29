@@ -1,0 +1,1060 @@
+2026-12-29 11:00:11,210 : INFO : root : Loading config.
+2026-12-29 11:00:11,211 : INFO : root : Raw command line: -t -X
+2026-12-29 11:00:11,214 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-29 11:00:11,215 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\4f0ee01f900ea1fd1e287c64814de981.mpf_cache
+2026-12-29 11:00:11,363 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\3ad4b93150e35f149f32e0047a45b2bd.mpf_cache
+2026-12-29 11:00:11,365 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\c34ae896c1c2511a0c304aa1cafc0a94.mpf_cache
+2026-12-29 11:00:11,366 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\3ad4b93150e35f149f32e0047a45b2bd.mpf_cache
+2026-12-29 11:00:11,367 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\af33a142312e9b46fea6c6004cec96e2.mpf_cache
+2026-12-29 11:00:11,367 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\946bc8b9ac0726ea49f2b4848be24c12.mpf_cache
+2026-12-29 11:00:11,368 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\64f6c345100bf2a29e7a065c77bfb384.mpf_cache
+2026-12-29 11:00:11,369 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\6eb29fae9c3a1f8b48c14f93a3c21dee.mpf_cache
+2026-12-29 11:00:11,369 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\04a6b3214cbf27cb026adc447d169c3f.mpf_cache
+2026-12-29 11:00:11,369 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\a544bf02e24c83153f2b6c26900e667a.mpf_cache
+2026-12-29 11:00:11,370 : INFO : ConfigProcessor : Loading config from cache: C:\Users\frank\AppData\Local\Temp\b3314ab0d04d4777aec8577b1f457bad.mpf_cache
+2026-12-29 11:00:11,370 : INFO : Machine : Mission Pinball Framework Core Engine v0.81.0
+2026-12-29 11:00:11,370 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'echo_args': True, 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-12-29-11-00-11-mpf-GOLDORAK-GO.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'smart_virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\frank\\documents\\goldorakgo\\logs\\2026-12-29-11-00-11-mpf-GOLDORAK-GO.log'}
+2026-12-29 11:00:11,371 : INFO : Machine : MPF path: C:\Users\frank\mpf081-env\Lib\site-packages\mpf
+2026-12-29 11:00:11,371 : INFO : Machine : Machine path: C:\Users\frank\documents\goldorakgo
+2026-12-29 11:00:11,371 : INFO : Machine : Platform: win32
+2026-12-29 11:00:11,371 : INFO : Machine : Python executable location: C:\Users\frank\mpf081-env\Scripts\python.exe
+2026-12-29 11:00:11,371 : INFO : Machine : Python version: 3.12.8 (64-bit)
+2026-12-29 11:00:11,372 : INFO : Machine : Initializing MPF...
+2026-12-29 11:00:11,572 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,617 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,617 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.81.0', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,618 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.81.0, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,618 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.8', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,734 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26300-SP0', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,735 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,735 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,735 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26300', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,735 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,735 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\frank\\documents\\goldorakgo\\logs\\2026-12-29-11-00-11-mpf-GOLDORAK-GO.log', 'prev_value': None, 'change': True}
+2026-12-29 11:00:11,735 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-12-29 11:00:11,789 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-12-29 11:00:11,789 : INFO : SwitchController : Found active switch: ('1-0-36', <Platform.SmartVirtual>) <switch.s_trough1>
+2026-12-29 11:00:11,789 : INFO : SwitchController : Found active switch: ('1-0-37', <Platform.SmartVirtual>) <switch.s_trough2>
+2026-12-29 11:00:11,789 : INFO : SwitchController : Found active switch: ('1-0-38', <Platform.SmartVirtual>) <switch.s_trough3>
+2026-12-29 11:00:11,789 : INFO : SwitchController : Found active switch: ('1-0-39', <Platform.SmartVirtual>) <switch.s_trough4>
+2026-12-29 11:00:11,811 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2026-12-29 11:00:11,819 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2026-12-29 11:00:19,571 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2026-12-29 11:00:19,573 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2026-12-29 11:00:19,576 : INFO : ball_device.bd_trough : BCH: Initial count: 4
+2026-12-29 11:00:19,577 : INFO : ball_device.bd_trough : State: idle
+2026-12-29 11:00:19,578 : INFO : ball_device.bd_catapult : BCH: Initial count: 0
+2026-12-29 11:00:19,578 : INFO : ball_device.bd_catapult : State: idle
+2026-12-29 11:00:19,578 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-12-29 11:00:19,578 : INFO : ball_device.bd_plunger : State: idle
+2026-12-29 11:00:19,625 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-12-29 11:00:19,639 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-12-29 11:00:19,639 : INFO : BallController : Initial balls found: 4
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_catapult'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_catapult_spinner'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cave'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_ramp_target'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_target1'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_target2'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_target3'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_central_target4'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_down_bumper'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_falling_target'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_flipper_left'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,641 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_hidden_target'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_high_bumper'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_bumper'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_door'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_high_target'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_highline'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_outlane'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_ramp1'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_ramp2'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_target1'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_target2'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_middle_target1'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_middle_target2'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_plunger'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_plunger_lane'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_door'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_high_target'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_highline'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_outlane'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,642 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_ramp1'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_ramp2'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_target1'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_target2'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_trough1'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_trough2'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_trough3'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_trough4'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_start_button'====== Args={'value': 67, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 0, 'top': [], 'total': 0}, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_catapult'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_catapult_spinner'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cave'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_ramp_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_central_target4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_down_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_falling_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_fire_button'====== Args={'value': 35, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_flipper_left'====== Args={'value': 192, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_flipper_right'====== Args={'value': 215, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_hidden_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_high_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_bumper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_door'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,643 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_high_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_highline'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_ramp1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_ramp2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_plunger'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_plunger_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_door'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_high_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_highline'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_ramp1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_ramp2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_target1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_target2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 172, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,645 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,645 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,645 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,645 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,645 : INFO : EventManager : Event: ======'machine_var_audits_switches_start_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,645 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-12-29 11:00:19,646 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-12-29 11:00:19,646 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-12-29 11:00:19,659 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-12-29 11:00:19,660 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-12-29 11:00:19,660 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-12-29 11:00:19,660 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-12-29 11:00:19,660 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-12-29 11:00:19,660 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-12-29 11:00:19,660 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-12-29 11:00:19,720 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-12-29 11:00:19,720 : INFO : Mode.attract : Started. Priority: 10
+2026-12-29 11:00:19,720 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-12-29 11:00:19,720 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_plunger'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_start'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_flipper_gauche'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_flipper_droit'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_plunger_lane'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_left_outline'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_left_inlane'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_left_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_left_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:19,721 : INFO : EventManager : Event: ======'tirage_left_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:19,722 : INFO : EventManager : Event: ======'tirage_left_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:19,722 : INFO : EventManager : Event: ======'tirage_right_outline'====== Args={'priority': 0}
+2026-12-29 11:00:19,722 : INFO : EventManager : Event: ======'tirage_right_inline'====== Args={'priority': 0}
+2026-12-29 11:00:19,722 : INFO : EventManager : Event: ======'tirage_right_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:19,722 : INFO : EventManager : Event: ======'tirage_right_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:19,722 : INFO : EventManager : Event: ======'tirage_right_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:19,722 : INFO : EventManager : Event: ======'tirage_right_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:19,722 : INFO : EventManager : Event: ======'tirage_catapult'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_shoot_again'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_final_battle'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_left_target1'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_left_target2'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_right_target1'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_right_target2'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_hidden_target'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_left_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_left_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_left_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_right_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_right_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_right_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_top_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_top_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_left_eye'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_right_eye'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_vega_saucers'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_right_mouth'====== Args={'priority': 0}
+2026-12-29 11:00:19,723 : INFO : EventManager : Event: ======'tirage_mission1'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_mission2'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_mission3'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_mission4'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_mission5'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_mission6'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_falling_target'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_middle_target1'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_middle_target2'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_left_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_right_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_right_orbit1a'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_right_orbit1b'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_right_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_right_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_cavea'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_caveb'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_central_ramp'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_left_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_left_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:19,724 : INFO : EventManager : Event: ======'tirage_left_ramp2a'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_left_ramp2b'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_left_orbit1'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_left_orbit2'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_left_highline'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_right_highline'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_right_post1a'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_right_post1b'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_right_post1c'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_left_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_right_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_dawn_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_playfield1'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_playfield2'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_playfield3'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_playfield4'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'tirage_fire'====== Args={'priority': 0}
+2026-12-29 11:00:19,725 : INFO : EventManager : Event: ======'attract_blue_played'====== Args={}
+2026-12-29 11:00:19,726 : INFO : EventManager : Event: ======'machine_var_attract_sequence_active'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-12-29 11:00:19,726 : INFO : EventManager : Event: ======'plunger_bleu'====== Args={}
+2026-12-29 11:00:19,726 : INFO : EventManager : Event: ======'start_eteint'====== Args={}
+2026-12-29 11:00:19,726 : INFO : EventManager : Event: ======'gauche_eteint'====== Args={}
+2026-12-29 11:00:19,726 : INFO : EventManager : Event: ======'droit_bleu'====== Args={}
+2026-12-29 11:00:19,726 : INFO : EventManager : Event: ======'plunger_lane_bleu'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'left_outline_eteint'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'left_inlane_bleu'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'left_guide1_bleu'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'left_guide2_bleu'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'left_slingshot1_bleu'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'left_slingshot2_eteint'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'right_outline_eteint'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'right_inline_bleu'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'right_guide1_bleu'====== Args={}
+2026-12-29 11:00:19,727 : INFO : EventManager : Event: ======'right_guide2_bleu'====== Args={}
+2026-12-29 11:00:19,728 : INFO : EventManager : Event: ======'right_slingshot1_bleu'====== Args={}
+2026-12-29 11:00:19,728 : INFO : EventManager : Event: ======'right_slingshot2_bleu'====== Args={}
+2026-12-29 11:00:19,728 : INFO : EventManager : Event: ======'catapult_bleu'====== Args={}
+2026-12-29 11:00:19,728 : INFO : EventManager : Event: ======'shoot_again_eteint'====== Args={}
+2026-12-29 11:00:19,728 : INFO : EventManager : Event: ======'final_battle_bleu'====== Args={}
+2026-12-29 11:00:19,728 : INFO : EventManager : Event: ======'left_target1_eteint'====== Args={}
+2026-12-29 11:00:19,729 : INFO : EventManager : Event: ======'left_target2_bleu'====== Args={}
+2026-12-29 11:00:19,729 : INFO : EventManager : Event: ======'right_target1_bleu'====== Args={}
+2026-12-29 11:00:19,731 : INFO : EventManager : Event: ======'right_target2_bleu'====== Args={}
+2026-12-29 11:00:19,734 : INFO : EventManager : Event: ======'hidden_target_bleu'====== Args={}
+2026-12-29 11:00:19,735 : INFO : EventManager : Event: ======'left_corn1_eteint'====== Args={}
+2026-12-29 11:00:19,735 : INFO : EventManager : Event: ======'left_corn2_bleu'====== Args={}
+2026-12-29 11:00:19,735 : INFO : EventManager : Event: ======'left_corn3_eteint'====== Args={}
+2026-12-29 11:00:19,735 : INFO : EventManager : Event: ======'right_corn1_bleu'====== Args={}
+2026-12-29 11:00:19,736 : INFO : EventManager : Event: ======'right_corn2_eteint'====== Args={}
+2026-12-29 11:00:19,736 : INFO : EventManager : Event: ======'right_corn3_eteint'====== Args={}
+2026-12-29 11:00:19,736 : INFO : EventManager : Event: ======'top_corn1_eteint'====== Args={}
+2026-12-29 11:00:19,736 : INFO : EventManager : Event: ======'top_corn2_bleu'====== Args={}
+2026-12-29 11:00:19,736 : INFO : EventManager : Event: ======'left_eye_eteint'====== Args={}
+2026-12-29 11:00:19,736 : INFO : EventManager : Event: ======'right_eye_eteint'====== Args={}
+2026-12-29 11:00:19,736 : INFO : EventManager : Event: ======'vega_saucers_bleu'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'right_mouth_eteint'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'mission1_bleu'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'mission2_eteint'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'mission3_bleu'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'mission4_eteint'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'mission5_bleu'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'mission6_eteint'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'falling_target_bleu'====== Args={}
+2026-12-29 11:00:19,737 : INFO : EventManager : Event: ======'middle_target1_bleu'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'middle_target2_eteint'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'left_high_target_bleu'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'right_high_target_bleu'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'right_orbit1a_bleu'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'right_orbit1b_eteint'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'right_ramp1a_bleu'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'right_ramp1b_bleu'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'cavea_eteint'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'caveb_bleu'====== Args={}
+2026-12-29 11:00:19,738 : INFO : EventManager : Event: ======'central_ramp_bleu'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'left_ramp1a_eteint'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'left_ramp1b_eteint'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'left_ramp2a_eteint'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'left_ramp2b_eteint'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'left_orbit1_bleu'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'left_orbit2_eteint'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'left_highline_bleu'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'right_highline_eteint'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'right_post1a_eteint'====== Args={}
+2026-12-29 11:00:19,739 : INFO : EventManager : Event: ======'right_post1b_eteint'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'right_post1c_eteint'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'left_bumper_bleu'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'right_bumper_eteint'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'dawn_bumper_eteint'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'playfield1_eteint'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'playfield2_bleu'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'playfield3_bleu'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'playfield4_bleu'====== Args={}
+2026-12-29 11:00:19,740 : INFO : EventManager : Event: ======'fire_eteint'====== Args={}
+2026-12-29 11:00:19,741 : INFO : Timer.attract_blue_phase : Starting Timer.
+2026-12-29 11:00:19,741 : INFO : EventManager : Event: ======'timer_attract_blue_phase_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-12-29 11:00:19,741 : INFO : EventManager : Event: ======'timer_attract_blue_phase_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-12-29 11:00:19,741 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-12-29 11:00:19,742 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'credits'}
+2026-12-29 11:00:19,742 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2026-12-29 11:00:19,836 : INFO : EventManager : Event: ======'slide_attract_created'====== Args={'_from_bcp': True}
+2026-12-29 11:00:19,836 : INFO : EventManager : Event: ======'slide__removed'====== Args={'_from_bcp': True}
+2026-12-29 11:00:19,836 : INFO : EventManager : Event: ======'slide_attract_active'====== Args={'original_context': 'attract', 'original_calling_context': 'mode_attract_started', 'priority': 10.0, 'cmd': 'slides_play', '_from_bcp': True}
+2026-12-29 11:00:19,912 : INFO : EventManager : Event: ======'tirage_plunger'====== Args={'priority': 0}
+2026-12-29 11:00:19,912 : INFO : EventManager : Event: ======'tirage_start'====== Args={'priority': 0}
+2026-12-29 11:00:19,912 : INFO : EventManager : Event: ======'tirage_flipper_gauche'====== Args={'priority': 0}
+2026-12-29 11:00:19,912 : INFO : EventManager : Event: ======'tirage_flipper_droit'====== Args={'priority': 0}
+2026-12-29 11:00:19,912 : INFO : EventManager : Event: ======'tirage_plunger_lane'====== Args={'priority': 0}
+2026-12-29 11:00:19,912 : INFO : EventManager : Event: ======'tirage_left_outline'====== Args={'priority': 0}
+2026-12-29 11:00:19,912 : INFO : EventManager : Event: ======'tirage_left_inlane'====== Args={'priority': 0}
+2026-12-29 11:00:19,912 : INFO : EventManager : Event: ======'tirage_left_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_left_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_left_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_left_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_right_outline'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_right_inline'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_right_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_right_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_right_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:19,916 : INFO : EventManager : Event: ======'tirage_right_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_catapult'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_shoot_again'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_final_battle'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_left_target1'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_left_target2'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_right_target1'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_right_target2'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_hidden_target'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_left_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_left_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_left_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_right_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_right_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_right_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_top_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_top_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:19,917 : INFO : EventManager : Event: ======'tirage_left_eye'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_right_eye'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_vega_saucers'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_right_mouth'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_mission1'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_mission2'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_mission3'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_mission4'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_mission5'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_mission6'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_falling_target'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_middle_target1'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_middle_target2'====== Args={'priority': 0}
+2026-12-29 11:00:19,918 : INFO : EventManager : Event: ======'tirage_left_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_right_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_right_orbit1a'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_right_orbit1b'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_right_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_right_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_cavea'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_caveb'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_central_ramp'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_left_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_left_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_left_ramp2a'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_left_ramp2b'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_left_orbit1'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_left_orbit2'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_left_highline'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_right_highline'====== Args={'priority': 0}
+2026-12-29 11:00:19,919 : INFO : EventManager : Event: ======'tirage_right_post1a'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_right_post1b'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_right_post1c'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_left_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_right_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_dawn_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_playfield1'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_playfield2'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_playfield3'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_playfield4'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'tirage_fire'====== Args={'priority': 0}
+2026-12-29 11:00:19,920 : INFO : EventManager : Event: ======'plunger_eteint'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'start_eteint'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'gauche_bleu'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'droit_eteint'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'plunger_lane_eteint'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'left_outline_eteint'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'left_inlane_eteint'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'left_guide1_bleu'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'left_guide2_eteint'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'left_slingshot1_bleu'====== Args={}
+2026-12-29 11:00:19,921 : INFO : EventManager : Event: ======'left_slingshot2_eteint'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'right_outline_eteint'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'right_inline_bleu'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'right_guide1_eteint'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'right_guide2_bleu'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'right_slingshot1_bleu'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'right_slingshot2_bleu'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'catapult_bleu'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'shoot_again_eteint'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'final_battle_bleu'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'left_target1_eteint'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'left_target2_bleu'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'right_target1_eteint'====== Args={}
+2026-12-29 11:00:19,922 : INFO : EventManager : Event: ======'right_target2_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'hidden_target_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'left_corn1_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'left_corn2_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'left_corn3_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'right_corn1_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'right_corn2_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'right_corn3_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'top_corn1_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'top_corn2_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'left_eye_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'right_eye_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'vega_saucers_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'right_mouth_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'mission1_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'mission2_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'mission3_eteint'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'mission4_bleu'====== Args={}
+2026-12-29 11:00:19,923 : INFO : EventManager : Event: ======'mission5_bleu'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'mission6_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'falling_target_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'middle_target1_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'middle_target2_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'left_high_target_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'right_high_target_bleu'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'right_orbit1a_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'right_orbit1b_bleu'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'right_ramp1a_bleu'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'right_ramp1b_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'cavea_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'caveb_eteint'====== Args={}
+2026-12-29 11:00:19,924 : INFO : EventManager : Event: ======'central_ramp_bleu'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'left_ramp1a_eteint'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'left_ramp1b_bleu'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'left_ramp2a_bleu'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'left_ramp2b_eteint'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'left_orbit1_eteint'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'left_orbit2_eteint'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'left_highline_bleu'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'right_highline_bleu'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'right_post1a_eteint'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'right_post1b_eteint'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'right_post1c_bleu'====== Args={}
+2026-12-29 11:00:19,925 : INFO : EventManager : Event: ======'left_bumper_bleu'====== Args={}
+2026-12-29 11:00:19,926 : INFO : EventManager : Event: ======'right_bumper_bleu'====== Args={}
+2026-12-29 11:00:19,926 : INFO : EventManager : Event: ======'dawn_bumper_eteint'====== Args={}
+2026-12-29 11:00:19,926 : INFO : EventManager : Event: ======'playfield1_bleu'====== Args={}
+2026-12-29 11:00:19,926 : INFO : EventManager : Event: ======'playfield2_eteint'====== Args={}
+2026-12-29 11:00:19,926 : INFO : EventManager : Event: ======'playfield3_bleu'====== Args={}
+2026-12-29 11:00:19,926 : INFO : EventManager : Event: ======'playfield4_eteint'====== Args={}
+2026-12-29 11:00:19,926 : INFO : EventManager : Event: ======'fire_bleu'====== Args={}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_plunger'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_start'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_flipper_gauche'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_flipper_droit'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_plunger_lane'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_left_outline'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_left_inlane'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_left_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_left_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_left_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:20,126 : INFO : EventManager : Event: ======'tirage_left_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_right_outline'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_right_inline'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_right_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_right_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_right_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_right_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_catapult'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_shoot_again'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_final_battle'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_left_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_left_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_right_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_right_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_hidden_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_left_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_left_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,127 : INFO : EventManager : Event: ======'tirage_left_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_right_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_right_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_right_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_top_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_top_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_left_eye'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_right_eye'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_vega_saucers'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_right_mouth'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_mission1'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_mission2'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_mission3'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_mission4'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_mission5'====== Args={'priority': 0}
+2026-12-29 11:00:20,128 : INFO : EventManager : Event: ======'tirage_mission6'====== Args={'priority': 0}
+2026-12-29 11:00:20,130 : INFO : EventManager : Event: ======'tirage_falling_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,130 : INFO : EventManager : Event: ======'tirage_middle_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,130 : INFO : EventManager : Event: ======'tirage_middle_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,130 : INFO : EventManager : Event: ======'tirage_left_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,130 : INFO : EventManager : Event: ======'tirage_right_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,130 : INFO : EventManager : Event: ======'tirage_right_orbit1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,131 : INFO : EventManager : Event: ======'tirage_right_orbit1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,131 : INFO : EventManager : Event: ======'tirage_right_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,131 : INFO : EventManager : Event: ======'tirage_right_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,131 : INFO : EventManager : Event: ======'tirage_cavea'====== Args={'priority': 0}
+2026-12-29 11:00:20,131 : INFO : EventManager : Event: ======'tirage_caveb'====== Args={'priority': 0}
+2026-12-29 11:00:20,131 : INFO : EventManager : Event: ======'tirage_central_ramp'====== Args={'priority': 0}
+2026-12-29 11:00:20,131 : INFO : EventManager : Event: ======'tirage_left_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_left_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_left_ramp2a'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_left_ramp2b'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_left_orbit1'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_left_orbit2'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_left_highline'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_right_highline'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_right_post1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,132 : INFO : EventManager : Event: ======'tirage_right_post1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_right_post1c'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_left_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_right_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_dawn_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_playfield1'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_playfield2'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_playfield3'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_playfield4'====== Args={'priority': 0}
+2026-12-29 11:00:20,134 : INFO : EventManager : Event: ======'tirage_fire'====== Args={'priority': 0}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'plunger_eteint'====== Args={}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'start_bleu'====== Args={}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'gauche_bleu'====== Args={}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'droit_eteint'====== Args={}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'plunger_lane_bleu'====== Args={}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'left_outline_eteint'====== Args={}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'left_inlane_eteint'====== Args={}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'left_guide1_bleu'====== Args={}
+2026-12-29 11:00:20,135 : INFO : EventManager : Event: ======'left_guide2_bleu'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'left_slingshot1_eteint'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'left_slingshot2_bleu'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'right_outline_bleu'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'right_inline_eteint'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'right_guide1_eteint'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'right_guide2_bleu'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'right_slingshot1_bleu'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'right_slingshot2_bleu'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'catapult_bleu'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'shoot_again_eteint'====== Args={}
+2026-12-29 11:00:20,136 : INFO : EventManager : Event: ======'final_battle_eteint'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'left_target1_eteint'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'left_target2_bleu'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'right_target1_bleu'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'right_target2_bleu'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'hidden_target_bleu'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'left_corn1_bleu'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'left_corn2_eteint'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'left_corn3_eteint'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'right_corn1_eteint'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'right_corn2_bleu'====== Args={}
+2026-12-29 11:00:20,137 : INFO : EventManager : Event: ======'right_corn3_bleu'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'top_corn1_eteint'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'top_corn2_eteint'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'left_eye_eteint'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'right_eye_bleu'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'vega_saucers_eteint'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'right_mouth_eteint'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'mission1_bleu'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'mission2_bleu'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'mission3_eteint'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'mission4_bleu'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'mission5_eteint'====== Args={}
+2026-12-29 11:00:20,138 : INFO : EventManager : Event: ======'mission6_bleu'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'falling_target_eteint'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'middle_target1_eteint'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'middle_target2_bleu'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'left_high_target_eteint'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'right_high_target_bleu'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'right_orbit1a_bleu'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'right_orbit1b_bleu'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'right_ramp1a_eteint'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'right_ramp1b_bleu'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'cavea_eteint'====== Args={}
+2026-12-29 11:00:20,139 : INFO : EventManager : Event: ======'caveb_bleu'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'central_ramp_bleu'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'left_ramp1a_eteint'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'left_ramp1b_eteint'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'left_ramp2a_eteint'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'left_ramp2b_eteint'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'left_orbit1_eteint'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'left_orbit2_eteint'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'left_highline_bleu'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'right_highline_bleu'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'right_post1a_eteint'====== Args={}
+2026-12-29 11:00:20,140 : INFO : EventManager : Event: ======'right_post1b_eteint'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'right_post1c_bleu'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'left_bumper_bleu'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'right_bumper_bleu'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'dawn_bumper_eteint'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'playfield1_eteint'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'playfield2_eteint'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'playfield3_eteint'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'playfield4_eteint'====== Args={}
+2026-12-29 11:00:20,141 : INFO : EventManager : Event: ======'fire_bleu'====== Args={}
+2026-12-29 11:00:20,334 : INFO : EventManager : Event: ======'tirage_plunger'====== Args={'priority': 0}
+2026-12-29 11:00:20,334 : INFO : EventManager : Event: ======'tirage_start'====== Args={'priority': 0}
+2026-12-29 11:00:20,334 : INFO : EventManager : Event: ======'tirage_flipper_gauche'====== Args={'priority': 0}
+2026-12-29 11:00:20,334 : INFO : EventManager : Event: ======'tirage_flipper_droit'====== Args={'priority': 0}
+2026-12-29 11:00:20,334 : INFO : EventManager : Event: ======'tirage_plunger_lane'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_left_outline'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_left_inlane'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_left_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_left_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_left_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_left_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_right_outline'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_right_inline'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_right_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:20,335 : INFO : EventManager : Event: ======'tirage_right_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_right_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_right_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_catapult'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_shoot_again'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_final_battle'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_left_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_left_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_right_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_right_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_hidden_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_left_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_left_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,336 : INFO : EventManager : Event: ======'tirage_left_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_right_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_right_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_right_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_top_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_top_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_left_eye'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_right_eye'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_vega_saucers'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_right_mouth'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_mission1'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_mission2'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_mission3'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_mission4'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_mission5'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_mission6'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_falling_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_middle_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_middle_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_left_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,337 : INFO : EventManager : Event: ======'tirage_right_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_orbit1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_orbit1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_cavea'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_caveb'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_central_ramp'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_left_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_left_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_left_ramp2a'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_left_ramp2b'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_left_orbit1'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_left_orbit2'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_left_highline'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_highline'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_post1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_post1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_post1c'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_left_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,338 : INFO : EventManager : Event: ======'tirage_right_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'tirage_dawn_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'tirage_playfield1'====== Args={'priority': 0}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'tirage_playfield2'====== Args={'priority': 0}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'tirage_playfield3'====== Args={'priority': 0}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'tirage_playfield4'====== Args={'priority': 0}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'tirage_fire'====== Args={'priority': 0}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'plunger_bleu'====== Args={}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'start_eteint'====== Args={}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'gauche_eteint'====== Args={}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'droit_bleu'====== Args={}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'plunger_lane_eteint'====== Args={}
+2026-12-29 11:00:20,339 : INFO : EventManager : Event: ======'left_outline_eteint'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'left_inlane_bleu'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'left_guide1_eteint'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'left_guide2_eteint'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'left_slingshot1_eteint'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'left_slingshot2_eteint'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'right_outline_eteint'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'right_inline_eteint'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'right_guide1_bleu'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'right_guide2_bleu'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'right_slingshot1_bleu'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'right_slingshot2_eteint'====== Args={}
+2026-12-29 11:00:20,340 : INFO : EventManager : Event: ======'catapult_eteint'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'shoot_again_eteint'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'final_battle_bleu'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'left_target1_bleu'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'left_target2_bleu'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'right_target1_bleu'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'right_target2_eteint'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'hidden_target_eteint'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'left_corn1_bleu'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'left_corn2_bleu'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'left_corn3_bleu'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'right_corn1_eteint'====== Args={}
+2026-12-29 11:00:20,341 : INFO : EventManager : Event: ======'right_corn2_eteint'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'right_corn3_bleu'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'top_corn1_bleu'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'top_corn2_bleu'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'left_eye_bleu'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'right_eye_bleu'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'vega_saucers_eteint'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'right_mouth_eteint'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'mission1_eteint'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'mission2_eteint'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'mission3_eteint'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'mission4_eteint'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'mission5_bleu'====== Args={}
+2026-12-29 11:00:20,342 : INFO : EventManager : Event: ======'mission6_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'falling_target_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'middle_target1_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'middle_target2_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'left_high_target_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'right_high_target_eteint'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'right_orbit1a_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'right_orbit1b_eteint'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'right_ramp1a_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'right_ramp1b_eteint'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'cavea_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'caveb_bleu'====== Args={}
+2026-12-29 11:00:20,343 : INFO : EventManager : Event: ======'central_ramp_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'left_ramp1a_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'left_ramp1b_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'left_ramp2a_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'left_ramp2b_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'left_orbit1_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'left_orbit2_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'left_highline_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'right_highline_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'right_post1a_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'right_post1b_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'right_post1c_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'left_bumper_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'right_bumper_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'dawn_bumper_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'playfield1_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'playfield2_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'playfield3_bleu'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'playfield4_eteint'====== Args={}
+2026-12-29 11:00:20,344 : INFO : EventManager : Event: ======'fire_eteint'====== Args={}
+2026-12-29 11:00:20,534 : INFO : EventManager : Event: ======'tirage_plunger'====== Args={'priority': 0}
+2026-12-29 11:00:20,535 : INFO : EventManager : Event: ======'tirage_start'====== Args={'priority': 0}
+2026-12-29 11:00:20,535 : INFO : EventManager : Event: ======'tirage_flipper_gauche'====== Args={'priority': 0}
+2026-12-29 11:00:20,535 : INFO : EventManager : Event: ======'tirage_flipper_droit'====== Args={'priority': 0}
+2026-12-29 11:00:20,535 : INFO : EventManager : Event: ======'tirage_plunger_lane'====== Args={'priority': 0}
+2026-12-29 11:00:20,535 : INFO : EventManager : Event: ======'tirage_left_outline'====== Args={'priority': 0}
+2026-12-29 11:00:20,535 : INFO : EventManager : Event: ======'tirage_left_inlane'====== Args={'priority': 0}
+2026-12-29 11:00:20,535 : INFO : EventManager : Event: ======'tirage_left_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:20,535 : INFO : EventManager : Event: ======'tirage_left_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_left_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_left_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_right_outline'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_right_inline'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_right_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_right_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_right_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_right_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_catapult'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_shoot_again'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_final_battle'====== Args={'priority': 0}
+2026-12-29 11:00:20,536 : INFO : EventManager : Event: ======'tirage_left_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_left_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_right_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_right_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_hidden_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_left_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_left_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_left_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_right_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_right_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,537 : INFO : EventManager : Event: ======'tirage_right_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_top_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_top_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_left_eye'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_right_eye'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_vega_saucers'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_right_mouth'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_mission1'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_mission2'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_mission3'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_mission4'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_mission5'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_mission6'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_falling_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,538 : INFO : EventManager : Event: ======'tirage_middle_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_middle_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_left_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_right_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_right_orbit1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_right_orbit1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_right_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_right_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_cavea'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_caveb'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_central_ramp'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_left_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_left_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,539 : INFO : EventManager : Event: ======'tirage_left_ramp2a'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_left_ramp2b'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_left_orbit1'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_left_orbit2'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_left_highline'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_right_highline'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_right_post1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_right_post1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_right_post1c'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_left_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_right_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_dawn_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_playfield1'====== Args={'priority': 0}
+2026-12-29 11:00:20,540 : INFO : EventManager : Event: ======'tirage_playfield2'====== Args={'priority': 0}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'tirage_playfield3'====== Args={'priority': 0}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'tirage_playfield4'====== Args={'priority': 0}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'tirage_fire'====== Args={'priority': 0}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'plunger_eteint'====== Args={}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'start_eteint'====== Args={}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'gauche_bleu'====== Args={}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'droit_eteint'====== Args={}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'plunger_lane_eteint'====== Args={}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'left_outline_eteint'====== Args={}
+2026-12-29 11:00:20,541 : INFO : EventManager : Event: ======'left_inlane_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_guide1_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_guide2_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_slingshot1_eteint'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_slingshot2_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_outline_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_inline_eteint'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_guide1_eteint'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_guide2_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_slingshot1_eteint'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_slingshot2_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'catapult_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'shoot_again_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'final_battle_eteint'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_target1_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_target2_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_target1_eteint'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_target2_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'hidden_target_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_corn1_eteint'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_corn2_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'left_corn3_bleu'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_corn1_eteint'====== Args={}
+2026-12-29 11:00:20,542 : INFO : EventManager : Event: ======'right_corn2_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'right_corn3_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'top_corn1_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'top_corn2_eteint'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'left_eye_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'right_eye_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'vega_saucers_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'right_mouth_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'mission1_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'mission2_eteint'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'mission3_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'mission4_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'mission5_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'mission6_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'falling_target_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'middle_target1_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'middle_target2_bleu'====== Args={}
+2026-12-29 11:00:20,544 : INFO : EventManager : Event: ======'left_high_target_bleu'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'right_high_target_bleu'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'right_orbit1a_bleu'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'right_orbit1b_eteint'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'right_ramp1a_eteint'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'right_ramp1b_eteint'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'cavea_eteint'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'caveb_bleu'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'central_ramp_eteint'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'left_ramp1a_bleu'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'left_ramp1b_bleu'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'left_ramp2a_bleu'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'left_ramp2b_bleu'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'left_orbit1_eteint'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'left_orbit2_eteint'====== Args={}
+2026-12-29 11:00:20,545 : INFO : EventManager : Event: ======'left_highline_eteint'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'right_highline_bleu'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'right_post1a_bleu'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'right_post1b_eteint'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'right_post1c_bleu'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'left_bumper_bleu'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'right_bumper_bleu'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'dawn_bumper_eteint'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'playfield1_eteint'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'playfield2_eteint'====== Args={}
+2026-12-29 11:00:20,546 : INFO : EventManager : Event: ======'playfield3_eteint'====== Args={}
+2026-12-29 11:00:20,547 : INFO : EventManager : Event: ======'playfield4_bleu'====== Args={}
+2026-12-29 11:00:20,547 : INFO : EventManager : Event: ======'fire_bleu'====== Args={}
+2026-12-29 11:00:20,722 : INFO : EventManager : Event: ======'tirage_plunger'====== Args={'priority': 0}
+2026-12-29 11:00:20,722 : INFO : EventManager : Event: ======'tirage_start'====== Args={'priority': 0}
+2026-12-29 11:00:20,722 : INFO : EventManager : Event: ======'tirage_flipper_gauche'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_flipper_droit'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_plunger_lane'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_left_outline'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_left_inlane'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_left_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_left_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_left_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_left_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_right_outline'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_right_inline'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_right_guide1'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_right_guide2'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_right_slingshot1'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_right_slingshot2'====== Args={'priority': 0}
+2026-12-29 11:00:20,723 : INFO : EventManager : Event: ======'tirage_catapult'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_shoot_again'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_final_battle'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_left_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_left_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_right_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_right_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_hidden_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_left_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,724 : INFO : EventManager : Event: ======'tirage_left_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_left_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_right_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_right_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_right_corn3'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_top_corn1'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_top_corn2'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_left_eye'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_right_eye'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_vega_saucers'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_right_mouth'====== Args={'priority': 0}
+2026-12-29 11:00:20,725 : INFO : EventManager : Event: ======'tirage_mission1'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_mission2'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_mission3'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_mission4'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_mission5'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_mission6'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_falling_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_middle_target1'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_middle_target2'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_left_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_right_high_target'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_right_orbit1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_right_orbit1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,726 : INFO : EventManager : Event: ======'tirage_right_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_right_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_cavea'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_caveb'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_central_ramp'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_left_ramp1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_left_ramp1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_left_ramp2a'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_left_ramp2b'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_left_orbit1'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_left_orbit2'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_left_highline'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_right_highline'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_right_post1a'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_right_post1b'====== Args={'priority': 0}
+2026-12-29 11:00:20,727 : INFO : EventManager : Event: ======'tirage_right_post1c'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'tirage_left_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'tirage_right_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'tirage_dawn_bumper'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'tirage_playfield1'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'tirage_playfield2'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'tirage_playfield3'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'tirage_playfield4'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'tirage_fire'====== Args={'priority': 0}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'plunger_eteint'====== Args={}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'start_eteint'====== Args={}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'gauche_bleu'====== Args={}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'droit_bleu'====== Args={}
+2026-12-29 11:00:20,728 : INFO : EventManager : Event: ======'plunger_lane_eteint'====== Args={}
+2026-12-29 11:00:20,729 : INFO : EventManager : Event: ======'left_outline_eteint'====== Args={}
+2026-12-29 11:00:20,729 : INFO : EventManager : Event: ======'left_inlane_bleu'====== Args={}
+2026-12-29 11:00:20,729 : INFO : EventManager : Event: ======'left_guide1_bleu'====== Args={}
+2026-12-29 11:00:20,729 : INFO : EventManager : Event: ======'left_guide2_bleu'====== Args={}
+2026-12-29 11:00:20,729 : INFO : EventManager : Event: ======'left_slingshot1_eteint'====== Args={}
+2026-12-29 11:00:20,729 : INFO : EventManager : Event: ======'left_slingshot2_eteint'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'right_outline_bleu'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'right_inline_bleu'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'right_guide1_eteint'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'right_guide2_eteint'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'right_slingshot1_eteint'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'right_slingshot2_eteint'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'catapult_eteint'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'shoot_again_bleu'====== Args={}
+2026-12-29 11:00:20,730 : INFO : EventManager : Event: ======'final_battle_bleu'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'left_target1_bleu'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'left_target2_bleu'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'right_target1_bleu'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'right_target2_eteint'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'hidden_target_eteint'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'left_corn1_eteint'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'left_corn2_eteint'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'left_corn3_bleu'====== Args={}
+2026-12-29 11:00:20,731 : INFO : EventManager : Event: ======'right_corn1_eteint'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'right_corn2_eteint'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'right_corn3_bleu'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'top_corn1_bleu'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'top_corn2_bleu'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'left_eye_eteint'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'right_eye_bleu'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'vega_saucers_eteint'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'right_mouth_bleu'====== Args={}
+2026-12-29 11:00:20,732 : INFO : EventManager : Event: ======'mission1_bleu'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'mission2_bleu'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'mission3_bleu'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'mission4_bleu'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'mission5_eteint'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'mission6_bleu'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'falling_target_bleu'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'middle_target1_bleu'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'middle_target2_eteint'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'left_high_target_bleu'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'right_high_target_eteint'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'right_orbit1a_eteint'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'right_orbit1b_eteint'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'right_ramp1a_eteint'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'right_ramp1b_eteint'====== Args={}
+2026-12-29 11:00:20,733 : INFO : EventManager : Event: ======'cavea_bleu'====== Args={}
+2026-12-29 11:00:20,734 : INFO : EventManager : Event: ======'caveb_eteint'====== Args={}
+2026-12-29 11:00:20,734 : INFO : EventManager : Event: ======'central_ramp_bleu'====== Args={}
+2026-12-29 11:00:20,734 : INFO : EventManager : Event: ======'left_ramp1a_eteint'====== Args={}
+2026-12-29 11:00:20,734 : INFO : EventManager : Event: ======'left_ramp1b_bleu'====== Args={}
+2026-12-29 11:00:20,734 : INFO : EventManager : Event: ======'left_ramp2a_eteint'====== Args={}
+2026-12-29 11:00:20,734 : INFO : EventManager : Event: ======'left_ramp2b_eteint'====== Args={}
+2026-12-29 11:00:20,734 : INFO : EventManager : Event: ======'left_orbit1_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'left_orbit2_eteint'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'left_highline_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'right_highline_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'right_post1a_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'right_post1b_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'right_post1c_eteint'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'left_bumper_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'right_bumper_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'dawn_bumper_eteint'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'playfield1_eteint'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'playfield2_eteint'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'playfield3_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'playfield4_bleu'====== Args={}
+2026-12-29 11:00:20,735 : INFO : EventManager : Event: ======'fire_bleu'====== Args={}
+2026-12-29 11:00:20,872 : INFO : Machine : Shutting down...
+2026-12-29 11:00:20,872 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-12-29 11:00:20,875 : INFO : root : MPF run loop ended.
