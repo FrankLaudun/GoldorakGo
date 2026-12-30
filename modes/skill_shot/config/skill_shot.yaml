@@ -15,6 +15,8 @@ shots:
     control_events:
       - events: skill_shot_select_right_ramp1
         state: 1
+      - events: skill_super_select_right_ramp1
+        state: 1
     show_tokens:
       light: l_right_ramp1
   skill_2:
@@ -23,6 +25,8 @@ shots:
     reset_events: skill_shot_reset
     control_events:
       - events: skill_shot_select_right_ramp2
+        state: 1
+      - events: skill_super_select_right_ramp2
         state: 1
     show_tokens:
       light: l_right_ramp2
@@ -33,6 +37,8 @@ shots:
     control_events:
       - events: skill_shot_select_left_ramp1
         state: 1
+      - events: skill_super_select_left_ramp1
+        state: 1
     show_tokens:
       light: l_left_ramp1
   skill_4:
@@ -42,6 +48,8 @@ shots:
     control_events:
       - events: skill_shot_select_left_ramp2
         state: 1
+      - events: skill_super_select_left_ramp2
+        state: 1
     show_tokens:
       light: l_left_ramp2
   skill_5:
@@ -50,6 +58,8 @@ shots:
     reset_events: skill_shot_reset
     control_events:
       - events: skill_shot_select_central_ramp
+        state: 1
+      - events: skill_super_select_central_ramp
         state: 1
     show_tokens:
       light: l_central_ramp
@@ -73,13 +83,114 @@ shot_profiles:
     loop: true
 
 variable_player:
-  skill_success:
-    score: 10000
+  mode_skill_shot_started:
+    skill_shot_phase:
+      int: 1
+      action: set_machine
+    skill_shot_initial_ramp:
+      string: ""
+      action: set_machine
+  skill_shot_select_right_ramp1{machine.skill_shot_phase == 1}:
+    skill_shot_initial_ramp:
+      string: "skill_1"
+      action: set_machine
+  skill_shot_select_right_ramp2{machine.skill_shot_phase == 1}:
+    skill_shot_initial_ramp:
+      string: "skill_2"
+      action: set_machine
+  skill_shot_select_left_ramp1{machine.skill_shot_phase == 1}:
+    skill_shot_initial_ramp:
+      string: "skill_3"
+      action: set_machine
+  skill_shot_select_left_ramp2{machine.skill_shot_phase == 1}:
+    skill_shot_initial_ramp:
+      string: "skill_4"
+      action: set_machine
+  skill_shot_select_central_ramp{machine.skill_shot_phase == 1}:
+    skill_shot_initial_ramp:
+      string: "skill_5"
+      action: set_machine
+  skill_initial_success:
+    score: 15000
+    skill_shot_phase:
+      int: 2
+      action: set_machine
+  skill_super_success:
+    score: 30000
+    skill_shot_phase:
+      int: 0
+      action: set_machine
+  skill_initial_failed:
+    skill_shot_phase:
+      int: 0
+      action: set_machine
+  skill_super_failed:
+    skill_shot_phase:
+      int: 0
+      action: set_machine
 
 event_player:
   mode_skill_shot_started:
     - skill_shot_reset
     - skill_shot_select_random|50ms
+  skill_initial_success:
+    - skill_shot_clear_slides
+    - skill_initial_success_show
+  skill_super_success:
+    - skill_shot_clear_slides
+    - skill_super_success_show
+    - skill_success
+  skill_initial_failed:
+    - skill_shot_clear_slides
+    - skill_initial_failed_show
+    - skill_failed
+  skill_super_failed:
+    - skill_shot_clear_slides
+    - skill_super_failed_show
+    - skill_failed
+  mode_skill_shot_will_stop:
+    - skill_shot_reset
+  skill_initial_success{machine.skill_shot_initial_ramp == "skill_1"}:
+    - skill_shot_reset
+    - skill_shot_select_super_random_except_1|50ms
+  skill_initial_success{machine.skill_shot_initial_ramp == "skill_2"}:
+    - skill_shot_reset
+    - skill_shot_select_super_random_except_2|50ms
+  skill_initial_success{machine.skill_shot_initial_ramp == "skill_3"}:
+    - skill_shot_reset
+    - skill_shot_select_super_random_except_3|50ms
+  skill_initial_success{machine.skill_shot_initial_ramp == "skill_4"}:
+    - skill_shot_reset
+    - skill_shot_select_super_random_except_4|50ms
+  skill_initial_success{machine.skill_shot_initial_ramp == "skill_5"}:
+    - skill_shot_reset
+    - skill_shot_select_super_random_except_5|50ms
+  skill_shot_select_right_ramp1{machine.skill_shot_phase == 2}:
+    - skill_super_shot_selected
+  skill_shot_select_right_ramp2{machine.skill_shot_phase == 2}:
+    - skill_super_shot_selected
+  skill_shot_select_left_ramp1{machine.skill_shot_phase == 2}:
+    - skill_super_shot_selected
+  skill_shot_select_left_ramp2{machine.skill_shot_phase == 2}:
+    - skill_super_shot_selected
+  skill_shot_select_central_ramp{machine.skill_shot_phase == 2}:
+    - skill_super_shot_selected
+  skill_shot_flashing_hit{machine.skill_shot_phase == 1}: skill_initial_success
+  skill_shot_unlit_hit{machine.skill_shot_phase == 1}: skill_initial_failed
+  timer_skill_shot_timeout_complete{machine.skill_shot_phase == 1}: skill_initial_failed
+  skill_shot_flashing_hit{machine.skill_shot_phase == 2}: skill_super_success
+  skill_shot_unlit_hit{machine.skill_shot_phase == 2}: skill_super_failed
+  timer_skill_super_shot_timeout_complete{machine.skill_shot_phase == 2}: skill_super_failed
+  skill_super_select_right_ramp1:
+    - skill_super_shot_selected
+  skill_super_select_right_ramp2:
+    - skill_super_shot_selected
+  skill_super_select_left_ramp1:
+    - skill_super_shot_selected
+  skill_super_select_left_ramp2:
+    - skill_super_shot_selected
+  skill_super_select_central_ramp:
+    - skill_super_shot_selected
 
 random_event_player:
   skill_shot_select_random:
@@ -92,6 +203,51 @@ random_event_player:
       - skill_shot_select_left_ramp1
       - skill_shot_select_left_ramp2
       - skill_shot_select_central_ramp
+  skill_shot_select_super_random_except_1:
+    scope: machine
+    force_different: true
+    force_all: false
+    events:
+      - skill_super_select_right_ramp2
+      - skill_super_select_left_ramp1
+      - skill_super_select_left_ramp2
+      - skill_super_select_central_ramp
+  skill_shot_select_super_random_except_2:
+    scope: machine
+    force_different: true
+    force_all: false
+    events:
+      - skill_super_select_right_ramp1
+      - skill_super_select_left_ramp1
+      - skill_super_select_left_ramp2
+      - skill_super_select_central_ramp
+  skill_shot_select_super_random_except_3:
+    scope: machine
+    force_different: true
+    force_all: false
+    events:
+      - skill_super_select_right_ramp1
+      - skill_super_select_right_ramp2
+      - skill_super_select_left_ramp2
+      - skill_super_select_central_ramp
+  skill_shot_select_super_random_except_4:
+    scope: machine
+    force_different: true
+    force_all: false
+    events:
+      - skill_super_select_right_ramp1
+      - skill_super_select_right_ramp2
+      - skill_super_select_left_ramp1
+      - skill_super_select_central_ramp
+  skill_shot_select_super_random_except_5:
+    scope: machine
+    force_different: true
+    force_all: false
+    events:
+      - skill_super_select_right_ramp1
+      - skill_super_select_right_ramp2
+      - skill_super_select_left_ramp1
+      - skill_super_select_left_ramp2
 
 timers:
   skill_shot_timeout:
@@ -101,23 +257,71 @@ timers:
     control_events:
       - action: start
         event: s_plunger_active
+      - action: stop
+        event: skill_initial_success
+      - action: stop
+        event: skill_initial_failed
+      - action: stop
+        event: mode_skill_shot_will_stop
+  skill_super_shot_timeout:
+    start_value: 0
+    end_value: 15
+    start_running: false
+    control_events:
+      - action: start
+        event: skill_super_shot_selected
+      - action: stop
+        event: skill_super_success
+      - action: stop
+        event: skill_super_failed
+      - action: stop
+        event: mode_skill_shot_will_stop
 
-state_machines:
-  skill_shot_success:
-    debug: true
-    states:
-      start:
-        label: skill_start_ready
-      success:
-        label: skill successful
-        events_when_started: skill_success
-      failed:
-        label: skill failed
-        events_when_started: skill_failed
-    transitions:
-      - source: start
-        target: success
-        events: skill_shot_flashing_hit
-      - source: start
-        target: failed
-        events: skill_shot_unlit_hit, timer_skill_shot_timeout_complete
+slide_player:
+  skill_shot_clear_slides:
+    skill_shot_reussi:
+      action: remove
+    skill_shot_perdu:
+      action: remove
+  skill_initial_success_show:
+    skill_shot_reussi:
+      priority: 500
+  skill_super_success_show:
+    skill_shot_reussi:
+      priority: 500
+  skill_initial_failed_show:
+    skill_shot_perdu:
+      priority: 500
+  skill_super_failed_show:
+    skill_shot_perdu:
+      priority: 500
+  ball_will_end:
+    skill_shot_reussi:
+      action: remove
+    skill_shot_perdu:
+      action: remove
+  mode_skill_shot_started:
+    skill_shot_reussi:
+      action: remove
+    skill_shot_perdu:
+      action: remove
+
+light_player:
+  mode_skill_shot_started:
+    l_right_ramp1: off
+    l_right_ramp2: off
+    l_left_ramp1: off
+    l_left_ramp2: off
+    l_central_ramp: off
+  skill_shot_reset:
+    l_right_ramp1: off
+    l_right_ramp2: off
+    l_left_ramp1: off
+    l_left_ramp2: off
+    l_central_ramp: off
+  mode_skill_shot_will_stop:
+    l_right_ramp1: off
+    l_right_ramp2: off
+    l_left_ramp1: off
+    l_left_ramp2: off
+    l_central_ramp: off

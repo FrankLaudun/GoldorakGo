@@ -1,4 +1,4 @@
-#config_version=6
+config_version=6
 
 mode:
  start_events: ball_started
@@ -19,7 +19,7 @@ mode:
 
 ball_saves:
  ball_save:
-   active_time: 10s
+   active_time: 15s
    hurry_up_time: 5s
    grace_period: 2s
    timer_start_events: playfield_active

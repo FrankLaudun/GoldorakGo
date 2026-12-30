@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bma1tlodlm48a"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_mpf_slide"]
+[ext_resource type="Texture2D" uid="uid://d2fg0jglvg07p" path="res://slides/skill_shot_reussi.png" id="2_reussi"]
+
+[node name="SkillShotReussi" type="Control" unique_id=49555843]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1605.0
+offset_bottom = 490.0
+script = ExtResource("1_mpf_slide")
+
+[node name="Image" type="Sprite2D" parent="." unique_id=1162359191]
+position = Vector2(802.5, 245)
+texture = ExtResource("2_reussi")
