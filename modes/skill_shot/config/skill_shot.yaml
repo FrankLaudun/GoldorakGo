@@ -11,27 +11,52 @@ shots:
   skill_1:
     switch: s_right_ramp1
     profile: skill_shot_profile
+    reset_events: skill_shot_reset
+    control_events:
+      - events: skill_shot_select_right_ramp1
+        state: 1
     show_tokens:
-      light: l_right_ramp1a
+      light: l_right_ramp1
   skill_2:
     switch: s_right_ramp2
     profile: skill_shot_profile
+    reset_events: skill_shot_reset
+    control_events:
+      - events: skill_shot_select_right_ramp2
+        state: 1
     show_tokens:
-      light: l_right_ramp2a
+      light: l_right_ramp2
   skill_3:
     switch: s_left_ramp1
     profile: skill_shot_profile
+    reset_events: skill_shot_reset
+    control_events:
+      - events: skill_shot_select_left_ramp1
+        state: 1
     show_tokens:
-      light: l_left_ramp1a
+      light: l_left_ramp1
   skill_4:
     switch: s_left_ramp2
     profile: skill_shot_profile
+    reset_events: skill_shot_reset
+    control_events:
+      - events: skill_shot_select_left_ramp2
+        state: 1
     show_tokens:
-      light: l_left_ramp2a
+      light: l_left_ramp2
+  skill_5:
+    switch: s_central_ramp_target
+    profile: skill_shot_profile
+    reset_events: skill_shot_reset
+    control_events:
+      - events: skill_shot_select_central_ramp
+        state: 1
+    show_tokens:
+      light: l_central_ramp
 
 shot_groups:
   skill_shot:
-    shots: skill_1, skill_2, skill_3, skill_4
+    shots: skill_1, skill_2, skill_3, skill_4, skill_5
 
 shot_profiles:
   skill_shot_profile:
@@ -51,6 +76,23 @@ variable_player:
   skill_success:
     score: 10000
 
+event_player:
+  mode_skill_shot_started:
+    - skill_shot_reset
+    - skill_shot_select_random|50ms
+
+random_event_player:
+  skill_shot_select_random:
+    scope: machine
+    force_different: false
+    force_all: false
+    events:
+      - skill_shot_select_right_ramp1
+      - skill_shot_select_right_ramp2
+      - skill_shot_select_left_ramp1
+      - skill_shot_select_left_ramp2
+      - skill_shot_select_central_ramp
+
 timers:
   skill_shot_timeout:
     start_value: 0
@@ -58,7 +100,7 @@ timers:
     start_running: false
     control_events:
       - action: start
-        event: ball_device_plunger_lane_ball_eject_success
+        event: s_plunger_active
 
 state_machines:
   skill_shot_success:

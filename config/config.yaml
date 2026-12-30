@@ -23,7 +23,7 @@ modes:
   - player_hero_select
 #  - center_post
 #  - ball_save
-#  - skill_shot
+  - skill_shot
 #  - vega_saucers # mission bumpers comme les jets sur AFM et RFM
 #  - multiballes_rampes
 

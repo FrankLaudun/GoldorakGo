@@ -1,5 +1,5 @@
 #config_version=6
-#À retenir : cette numérotation suppose que les 73 LED seront raccordées en chaîne sur la sortie NEO 0, dans le même ordre que cette liste. La documentation CobraPin prévoit bien cette plage d'adresses
+#À retenir : cette numérotation suppose que les 80 LED seront raccordées en chaîne sur la sortie NEO 0, dans le même ordre que cette liste. La documentation CobraPin prévoit bien cette plage d'adresses
 
 lights:
   l_plunger: # lumière bouton plunger
@@ -150,3 +150,17 @@ lights:
     number: 0-0-72
   l_fire: # lumière du bouton fire
     number: 0-0-73
+  l_right_ramp1: # lumière rampe droite 1 située au dessus de l'entrée de la rampe
+    number: 0-0-74
+  l_right_ramp2: # lumière rampe droite 2 située au dessus de l'entrée de la rampe
+    number: 0-0-75
+  l_left_ramp1: # lumière rampe gauche 1 située au dessus de l'entrée de la rampe
+    number: 0-0-76
+  l_left_ramp2: # lumière rampe gauche 2 située au dessus de l'entrée de la rampe
+    number: 0-0-77
+  l_right_ramp2a: # insert rampe droite 2 a
+    number: 0-0-78
+  l_right_ramp2b: # insert rampe droite 2 b 
+    number: 0-0-79
+  # à mettre : 2 flashers danns le fronton
+  # à mettre lumières UV

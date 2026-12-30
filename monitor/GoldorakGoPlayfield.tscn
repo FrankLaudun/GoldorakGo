@@ -535,3 +535,45 @@ scale = Vector2(0.12641975, 0.12641975)
 texture = ExtResource("3_2axcw")
 script = ExtResource("3_vmc4c")
 width_inches = 0.2
+
+[node name="l_right_ramp2a" type="Sprite2D" parent="lights" unique_id=320955630]
+position = Vector2(378, 538)
+scale = Vector2(0.12641975, 0.12641975)
+texture = ExtResource("3_2axcw")
+script = ExtResource("3_vmc4c")
+width_inches = 0.2
+
+[node name="l_right_ramp2b" type="Sprite2D" parent="lights" unique_id=439653072]
+position = Vector2(361, 561)
+scale = Vector2(0.12641975, 0.12641975)
+texture = ExtResource("3_2axcw")
+script = ExtResource("3_vmc4c")
+width_inches = 0.2
+
+[node name="l_right_ramp1" type="Sprite2D" parent="lights" unique_id=1831941728]
+position = Vector2(402, 298)
+scale = Vector2(0.12641975, 0.12641975)
+texture = ExtResource("3_2axcw")
+script = ExtResource("3_vmc4c")
+width_inches = 0.2
+
+[node name="l_right_ramp2" type="Sprite2D" parent="lights" unique_id=617008489]
+position = Vector2(394, 511)
+scale = Vector2(0.12641975, 0.12641975)
+texture = ExtResource("3_2axcw")
+script = ExtResource("3_vmc4c")
+width_inches = 0.2
+
+[node name="l_left_ramp1" type="Sprite2D" parent="lights" unique_id=499389142]
+position = Vector2(134, 228)
+scale = Vector2(0.12641975, 0.12641975)
+texture = ExtResource("3_2axcw")
+script = ExtResource("3_vmc4c")
+width_inches = 0.2
+
+[node name="l_left_ramp2" type="Sprite2D" parent="lights" unique_id=2025338320]
+position = Vector2(158, 146)
+scale = Vector2(0.12641975, 0.12641975)
+texture = ExtResource("3_2axcw")
+script = ExtResource("3_vmc4c")
+width_inches = 0.2
