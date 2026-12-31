@@ -5,6 +5,7 @@ mode:
   stop_events:
     - skill_success
     - skill_failed
+    - ball_save_ball_save_saving_ball
   priority: 500
 
 shots:
